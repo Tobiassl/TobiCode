@@ -1,16 +1,25 @@
-# Licencias de terceros y atribuciones
+# Componentes de terceros · Third-party components
 
-Esta página resume las licencias de los componentes de terceros incluidos en los paquetes de la release. Los textos completos viajan en la carpeta Licenses de cada ZIP. El código fuente propio de TobiCode no se publica en este repositorio; ninguna licencia siguiente obliga a hacerlo.
+Revisión de la preview 1.0.0. Los avisos identifican dependencias posibles; confirmar la composición exacta de cada ejecutable requiere comparar compilaciones, bibliotecas y dependencias transitivas. Esta revisión no certifica el cumplimiento jurídico.
 
-| Componente | Licencia | Obligación y cumplimiento |
-|---|---|---|
-| OpenCode 2.6.7 (base y archivos adaptados) | MIT | Aviso conservado (OpenCode-LICENSE.txt). Sin obligación de publicar fuentes. |
-| Anthropic SDK para TypeScript (@anthropic-ai/sdk 0.71.2 y 1.3.0, dentro del motor) | MIT en versiones anteriores a 1.0.0; Apache-2.0 desde 1.0.0 | Avisos incluidos en Licenses/NPM-NOTICES.txt de cada paquete. Redistribución permitida con aviso; sin obligación de publicar fuentes. |
-| TestDisk / PhotoRec (CGSecurity) | GPL-2.0 o posterior | Código fuente correspondiente incluido en cada paquete (Herramientas/Paquetes/testdisk-7.2.tar.bz2) junto a los binarios. |
-| FFmpeg (build mínimo solo-decodificación, sin componentes GPL ni nonfree) | LGPL-2.1 o posterior | Fuente, versión exacta y SHA-256 publicados en Licenses/FFMPEG-SOURCE.md de cada paquete. |
-| zlib 1.3.2 | zlib | Licencia en Licenses/LICENSE-ZLIB. |
-| Runtime .NET y WindowsDesktop (Microsoft) | MIT y avisos de terceros de Microsoft | Textos incluidos en Licenses de cada paquete. |
-| Vosk y modelo de voz en español | Ver Licenses/Voz-LICENSE.txt en cada paquete | Aviso incluido. |
-| AndroidX, ZXing, JourneyApps (Remote) | Apache-2.0 / MIT permisivas | Avisos conservados en el paquete; sin obligación de publicar fuentes. |
+| Componente | Evidencia y obligaciones |
+|---|---|
+| OpenCode 2.6.7 y Rune | MIT. Mantener copyright y texto de licencia en copias y partes sustanciales. [Avisos](AVISOS.md). |
+| .NET y WindowsDesktop | El ZIP Windows incluye licencias y avisos de Microsoft en `Licenses/`. Conservarlos junto con los de dependencias nativas. |
+| Vosk 0.3.45 y vosk-model-small-es-0.42 | `Voz-LICENSE.txt` declara Apache-2.0. Incluir licencia, avisos aplicables y señalar modificaciones. Comprobar procedencia y bibliotecas vinculadas. |
+| JavaScript y motores | `NPM-NOTICES.txt` identifica, entre otros, @anthropic-ai/sdk 0.71.2 (MIT) y 1.3.0 (Apache-2.0). Preservar permisos, atribuciones y NOTICE aplicables. Dos entradas sin identificador (@solidjs/start y xmlhttprequest-ssl) contienen textos permisivos. Verificar el inventario real por plataforma. |
+| MPL y LGPL | Los avisos mencionan resvg, lightningcss y satori (MPL-2.0), sharp (incluye LGPL-3.0+) y OpenTUI (LGPL-2.1+ para componentes). Si se distribuyen, identificar archivos cubiertos, facilitar fuentes y, cuando corresponda, permitir sustitución o reenlazado. |
+| FFmpeg 9.0.2 | `FFMPEG-SOURCE.md` describe enlace estático con OpenTUI, fuente y hash. Si está integrado, comprobar LGPL-2.1+, acceso equivalente al código correspondiente, scripts, materiales para reenlazar y condiciones de modificación y depuración. El enlace por sí solo no acredita cumplimiento. |
+| TestDisk y PhotoRec 7.2 | GPL-2.0 o posterior. Los cuatro ZIP contienen `Herramientas/Paquetes/testdisk-7.2.tar.bz2` con fuentes de ambos programas y configuración. Falta cotejar la compilación, parches, scripts y fuentes de bibliotecas incluidas, entre ellas Cygwin, Qt y GLib en Windows. Mantener licencia y derechos GPL. |
+| Remote 1.0.2-preview | AndroidX Core 1.15.0, JourneyApps 4.3.0 y ZXing Core 3.5.3: revisar Apache-2.0 y NOTICE. Hay metadatos de AndroidX y Kotlin/coroutines. No se identificó un conjunto completo de avisos en la APK. Revisar transitivas y facilitar avisos también al descargarla por separado. |
+| MCP y Browse | Soporte, Servidor, USB, BSOD y limpieza requieren revisar las dependencias de cada implementación. Para `Private/browse.exe` no se acreditó la autorización específica de redistribución. No inferirla de la licencia de OpenCode. |
+| Otros componentes | Conservar licencias de Inter, Commit Mono, zlib, LLVM, Zig, WebP y demás bibliotecas según `Licenses/`. Comprobar avisos, atribuciones y restricciones sobre nombres de fuentes antes de modificar o redistribuir. |
 
-Los nombres de terceros identifican a sus proyectos y no implican afiliación ni patrocinio.
+## English
+
+This is a distribution review, not legal clearance. Notices alone cannot establish what each binary contains. Preserve copyright, license and applicable NOTICE files for OpenCode, Rune, .NET, Vosk, the Spanish model, SDKs, fonts and native libraries. Mark changes where required.
+
+- All four ZIPs contain TestDisk and PhotoRec 7.2 sources. Matching builds, patches, scripts and bundled library sources still need verification.
+- Check MPL file-level source availability and LGPL replacement or relinking rights for the components listed above. OpenTUI describes static FFmpeg linkage. Verify corresponding sources and build materials beyond the upstream URL.
+- Confirm AndroidX, JourneyApps, ZXing and transitive notices for standalone APK users. Verify the MCP dependency inventory and permission to redistribute Browse separately.
+- These conditions govern the covered components. No new license for original TobiCode additions is granted here.

@@ -1,13 +1,26 @@
-# Privacidad y comunicación de incidencias
+# Privacidad · Privacy
 
-El perfil portable puede contener conversaciones, configuraciones, credenciales, borradores y autorizaciones. No compartas `Data`, `Workspace`, copias de perfiles, volcados de memoria, imágenes de disco ni códigos QR. Los informes pueden revelar nombres de equipo y usuario, direcciones IP y rutas. Sustituí esos datos por ejemplos ficticios antes de adjuntar archivos o capturas.
+| Lugar | Qué puede quedar o transmitirse |
+|---|---|
+| Carpeta portable | `Data/` puede guardar sesiones, configuración, registros, caché, credenciales y vínculos. `Workspace/` puede contener documentos e informes. Si usás USB, viajan en esa unidad. |
+| Equipo anfitrión | Pueden quedar temporales, registros del sistema, cachés de controladores o archivos de recuperación. Una ejecución portable puede dejar rastros. |
+| Chat y MCP | Las consultas, fragmentos de archivos y resultados autorizados pueden llegar al proveedor de IA. Revisá sus condiciones de retención. Las rutas, volcados y eventos pueden identificar a personas o equipos. |
+| Red | Browse tiene actualización automática configurada. La navegación y los diagnósticos externos pueden revelar IP y destinos. La opción de red `--internet` puede realizar consultas DNS y TLS a example.com y www.microsoft.com. |
+| Voz | Desktop utiliza Vosk local. El dictado de Android depende del servicio de voz del dispositivo, que puede procesar audio en línea. El texto enviado pasa al chat. |
+| Remote | El móvil puede recibir mensajes, títulos de sesiones y modelos, cambiar la selección y enviar texto. Puede conservar autorización y borradores. El QR temporal contiene datos de conexión. Revocá el vínculo desde el PC si perdés el teléfono. |
 
-Remote se vincula mediante un QR temporal de Windows Desktop. La autorización se conserva hasta que se olvide o revoque. Si perdés el móvil, revocá el vínculo desde el PC. No expongas el puerto de Desktop a Internet. Un borrador puede quedar en el almacenamiento privado de la aplicación. La cámara se utiliza para la vinculación. El proveedor de voz de Android puede procesar audio en línea. El contenido enviado a Desktop puede llegar al proveedor de IA y a las herramientas que se utilicen en esa sesión.
+La contraseña maestra protege valores de credenciales del perfil; no cifra todas las conversaciones. En Windows, Remote usa DPAPI del usuario actual para su estado. Copiar la carpeta a otra cuenta o equipo puede exigir volver a vincular. Tras cambiar la ruta, revisá proyectos y herramientas que guarden rutas absolutas.
 
-El diagnóstico de red opcional con `--internet` hace consultas DNS y conexiones TLS a example.com y www.microsoft.com. Los servicios externos pueden ver tu dirección IP. Las funciones de red, proveedores, actualizaciones y conexiones remotas pueden depender de terceros.
+**Trabajo con clientes:** obtené permiso, separá perfiles, cifrá el soporte y sus copias, y revisá cada resultado antes de compartirlo. No adjuntes perfiles, volcados, imágenes de disco, archivos de configuración, QR ni registros sin depurar. Al terminar, desvinculá el móvil y acordá la conservación o eliminación de datos.
 
-Para informar de errores usá una reproducción con datos ficticios. Evitá incluir información privada en incidencias públicas. Para vulnerabilidades utilizá un canal privado acordado con el responsable del proyecto; si no está disponible, no publiques credenciales ni datos de afectados.
+La limpieza Unix consulta metadatos; el chat puede incluir cantidades, tamaños y estados. `./TobiCode-CLI limpieza previa` permite consultar el inventario local sin enviarlo al chat. En Windows, la autorización para compartir datos de soporte y las confirmaciones de borrado son decisiones distintas.
 
-## Limpieza
+## English
 
-El MCP Unix consulta metadatos de ubicaciones predefinidas. El chat puede compartir rutas genéricas, cantidades, tamaños y estados con el proveedor. La herramienta local `./TobiCode-CLI limpieza previa` funciona sin enviar el inventario al chat. El plan se mantiene en memoria del servidor durante cinco minutos. En Windows se pide permiso local para compartir y el borrado requiere confirmaciones separadas.
+`Data/` can hold settings, sessions, credentials, logs, caches and pairing state. `Workspace/` can contain reports and client files. They travel with the USB drive. System logs, temporary files and driver caches can remain on the host.
+
+AI providers may receive prompts, file excerpts and approved tool output. Check retention terms. Browse is configured for automatic updates. Network diagnostics and browsing may disclose your IP and destinations; `--internet` can contact example.com and www.microsoft.com via DNS and TLS. Unix cleanup can report metadata to chat; local preview avoids sending the inventory. Windows support sharing and deletion confirmations are separate.
+
+Desktop speech recognition uses local Vosk. Android speech services may process audio online. Sent text can reach the AI provider. Remote can receive messages, session titles and model information, change selections and send text. Pairing state and drafts may persist. Keep the QR private and revoke lost phones on the PC.
+
+The master password protects credential values, not the whole profile. Remote uses Windows current-user DPAPI. Moving computers or accounts may require pairing again. Check stored paths after moving. Get client permission, isolate profiles, encrypt storage and backups, review outgoing results and agree on retention. Never share raw logs, profiles, dumps, disk images or QR codes.

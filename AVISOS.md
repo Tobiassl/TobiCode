@@ -1,8 +1,15 @@
-# Autoría, licencias y alcance
+# Autoría y alcance · Attribution and scope
 
-- [OpenCode 2.6.7](https://github.com/anomalyco/opencode/tree/v2.6.7) y sus archivos adaptados conservan los avisos MIT en `OpenCode-LICENSE.txt`. Los cambios de Desktop se acompañan de (MIT, Anomaly).
-- Los cambios incluyen identidad visual, arranque portable, integración de diagnóstico, voz, sesiones y vinculación. Los nombres de terceros identifican sus proyectos. No se afirma patrocinio ni aval.
-- No se concede aquí una licencia general adicional para las aportaciones originales de TobiCode. Los términos anteriores siguen aplicándose al código preexistente. Las demás dependencias conservan sus licencias respectivas.
-- La aplicación Android de la release incluye AndroidX, ZXing y JourneyApps (zxing-android-embedded), bajo licencias permisivas Apache-2.0/MIT; sus avisos se conservan en los paquetes y se resumen en TERCEROS.md de este repositorio. Ninguna exige publicar el código fuente propio de TobiCode.
-- Los lanzadores de recuperación utilizan [TestDisk y PhotoRec](https://www.cgsecurity.org/) de CGSecurity (GPL v2 o posterior). Cada paquete público incluye el código fuente correspondiente completo (testdisk-7.2.tar.bz2 en Herramientas/Paquetes) junto a los binarios, cumpliendo la obligación de fuente de la GPL; las bibliotecas incluidas conservan sus licencias en la carpeta Licenses de cada paquete.
-- Este repositorio tampoco contiene ejecutables de Browse, motores de OpenCode, runtimes de .NET, FFmpeg, modelos de Vosk ni bibliotecas nativas. Sus licencias y obligaciones de distribución deben comprobarse por separado antes de distribuir binarios.
+TobiCode adapta [OpenCode 2.6.7](https://github.com/anomalyco/opencode/tree/v2.6.7) y Rune para soporte técnico. Las adaptaciones incluyen identidad visual, arranque portable, diagnóstico, dictado y vinculación. Se conservan íntegros los avisos MIT de [OpenCode](docs/OpenCode-LICENSE.txt) y [Desktop / Anomaly](docs/Desktop-LICENSE.txt).
+
+Este repositorio publica documentación y recursos gráficos. Las distribuciones se ofrecen en Releases. La descarga gratuita no concede una licencia general sobre las aportaciones originales de TobiCode. Cada componente de terceros conserva sus derechos y condiciones. Las referencias a marcas identifican sus productos y no implican patrocinio.
+
+El ZIP de Windows incluye una nota de una edición personal en `Documentacion/PERSONAL.txt`. Su alcance y la autorización de redistribución de Browse requieren aclaración. Consultá [la revisión de terceros](TERCEROS.md) antes de redistribuir.
+
+## English
+
+TobiCode adapts OpenCode 2.6.7 and Rune for IT support, adding branding, portable startup, diagnostics, dictation and pairing. Original MIT notices for OpenCode and Desktop are linked above.
+
+This repository contains documentation and graphics. Downloads are provided through Releases. Free downloads do not grant a blanket license for original additions. Third-party rights and terms remain unchanged. Product names identify their owners and imply no endorsement.
+
+The Windows ZIP contains a personal-edition note in `Documentacion/PERSONAL.txt`. Its scope and permission to redistribute Browse need clarification. Review [third-party notices](TERCEROS.md) before redistribution.

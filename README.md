@@ -1,177 +1,214 @@
-<p align="center"><img src="docs/logo.png" width="220" alt="Logotipo de TobiCode"></p>
+<p align="center"><img src="docs/logo.png" width="116" alt="TobiCode Portable"></p>
 
 # TobiCode Portable & Remote
 
-Herramientas portables de IA para soporte técnico: diagnóstico, rescate, recuperación y asistencia remota desde el móvil — sin instalación y con tus datos siempre en una carpeta tuya.
+[Español](README.md) | [English](README.en.md)
 
-**Versión actual: 1.0.0-preview** · Windows x64 · Linux x64 · macOS Intel y Apple Silicon · Android (Remote)
+Asistente de inteligencia artificial portable para diagnóstico, reparación, recuperación y asistencia técnica de equipos informáticos.
 
-> TobiCode se basa en [OpenCode](https://github.com/anomalyco/opencode) (licencia MIT) y añade todo lo que un técnico necesita en campo: servidores MCP de soporte, análisis de BSOD, rescate en WinPE, dictado en español y TobiCode Remote para seguir las sesiones desde el móvil. No es una copia de OpenCode: es una distribución completa y portable orientada a reparar equipos.
+[![Release](https://img.shields.io/github/v/release/Tobiassl/TobiCode?include_prereleases&color=087f8c)][all]
+[![Preview](https://img.shields.io/badge/status-Preview-975600)][tag]
+[![Downloads](https://img.shields.io/github/downloads/Tobiassl/TobiCode/total)][all]
+[![Stars](https://img.shields.io/github/stars/Tobiassl/TobiCode?style=flat&color=087f8c)](https://github.com/Tobiassl/TobiCode)
+[![Last commit](https://img.shields.io/github/last-commit/Tobiassl/TobiCode)](https://github.com/Tobiassl/TobiCode/commits/main/)
 
-## Capturas
+## Descargas · 1.0.0-preview
 
-<p align="center"><img src="docs/screenshots/Desktop.png" width="860" alt="TobiCode Desktop en pantalla inicial"></p>
-<p align="center"><em>Desktop — pantalla inicial, con la vinculación móvil y el botón de apoyo visibles.</em></p>
+[![Windows x64](https://img.shields.io/badge/Windows-x64-0969da?style=for-the-badge)][win]
+[![Linux x64](https://img.shields.io/badge/Linux-x64-08696e?style=for-the-badge)][linux]
+[![macOS Intel](https://img.shields.io/badge/macOS-Intel-465569?style=for-the-badge)][intel]
+[![macOS Apple Silicon](https://img.shields.io/badge/macOS-ARM64-465569?style=for-the-badge)][arm]
+[![Android Remote APK](https://img.shields.io/badge/Android-Remote_APK-157347?style=for-the-badge)][apk]
 
-<p align="center"><img src="docs/screenshots/CLI.png" width="860" alt="TobiCode CLI en terminal"></p>
-<p align="center"><em>CLI en terminal — /mcps, dictado (F10), modelos (F6/F7) y apoyo (F9) en el pie.</em></p>
+[**Todas las versiones**][all] · [**SHA256SUMS.txt**][sha] · [![WinPE](https://img.shields.io/badge/WinPE-Windows_ZIP-465569)][win]
 
-<p align="center"><img src="docs/screenshots/WinPE-Rescate.png" width="860" alt="TobiCode en modo rescate WinPE"></p>
-<p align="center"><em>Modo rescate (WinPE) — misma terminal, lista para arrancar desde USB.</em></p>
+**¿Usás un PC con Windows?** Descargá el ZIP de Windows, extraelo y abrí `TobiCode.exe`. La APK aparte es para el móvil. Verificá primero el SHA-256.
 
-## Características principales
+| ZIP / APK | MiB | Incluye |
+|---|---:|---|
+| [TobiCode-Windows-x64.zip][win] | 319.9 | Desktop, CLI, WinPE, Remote APK |
+| [TobiCode-Linux-x64.zip][linux] | 149.5 | CLI · x86_64 |
+| [TobiCode-macOS-Intel.zip][intel] | 129.7 | CLI · Intel |
+| [TobiCode-macOS-ARM64.zip][arm] | 131.6 | CLI · Apple Silicon |
+| [TobiCode-Remote.apk][apk] | 2.0 | Android · 1.0.2-preview |
 
-- **Asistente de IA para soporte técnico** — chat con el proveedor que tú configures (API propia u otros servicios), sesiones locales y memoria de trabajo en tu carpeta portable.
-- **Diagnóstico de redes y hardware** — conectividad, DNS, rutas y estado del sistema; monitor de CPU, RAM, GPU (incluida VRAM y temperaturas cuando hay sensores), discos y eventos WHEA.
-- **Análisis de BSOD** — consulta de códigos y análisis de volcados (Minidump, LiveKernelReports, WER) con informe local, sin subir archivos.
-- **Rescate y recuperación** — herramientas de rescate local, TestDisk y PhotoRec para imágenes de disco (trabaja siempre sobre copias, nunca sobre el original).
-- **Limpieza segura de disco** — vista previa por categorías con rutas, cantidades y consecuencias; selección y exclusión antes de borrar; simulación; confirmación explícita en el chat y en pantalla; revalidación de cada archivo antes de eliminarlo e informe del espacio realmente liberado. En Linux y macOS la limpieza es solo de análisis/simulación (sin borrado). La papelera y las actualizaciones de Windows solo se inventarían: nunca se vacían aquí.
-- **Dictado en español sin conexión** — motor Vosk local (F10 o botón de micrófono), con parciales en directo y corrección de puntuación.
-- **Portabilidad total** — descomprime y ejecuta. Todo (conversaciones, configuración, credenciales cifradas) vive dentro de la carpeta del programa; muévela de disco o de PC conservando estructura.
-- **WinPE / Sergei Strelec** — lanzador de rescate para arrancar en entornos de reparación (ver estado de pruebas más abajo).
+[![Apoyar](https://img.shields.io/badge/Apoyar-Revolut-08696e)][support]
 
-## Servidores MCP incluidos
+## TobiCode Desktop
 
-| Servidor | Qué hace |
-|---|---|
-| Soporte Windows (15 herramientas) | Servicios, equipo, rendimiento, discos, red, dispositivos, eventos, protección, batería, SMART y limpieza segura con confirmación |
-| Servidor Windows (6) | Utilidades y estado del servidor local |
-| USB / Rescate (12) | BSOD, centro de recuperación y herramientas USB |
-| Browse (3) | Navegador integrado para consulta |
+![Inicio de Desktop en un entorno de prueba](docs/screenshots/Desktop.png)
 
-Los resultados del MCP de soporte se muestran primero en tu pantalla y solo se comparten con el chat si los apruebas.
-## Descargas
+<!-- YouTube: añadir aquí la demostración publicada y revisada. -->
 
-La versión pública inicial es una **preview (1.0.0-preview)**. Descarga el paquete de tu plataforma desde la página de releases del repositorio:
+## Funciones principales
 
-- **Windows x64:** [TobiCode-Windows-x64.zip](https://github.com/Tobiassl/TobiCode/releases/download/v1.0.0-preview/TobiCode-Windows-x64.zip) — incluye Desktop, CLI, WinPE, herramientas y la APK de Remote.
-- **Linux x64:** [TobiCode-Linux-x64.zip](https://github.com/Tobiassl/TobiCode/releases/download/v1.0.0-preview/TobiCode-Linux-x64.zip) — CLI en terminal (requiere Python 3.9+ para el MCP de limpieza).
-- **macOS Intel:** [TobiCode-macOS-Intel.zip](https://github.com/Tobiassl/TobiCode/releases/download/v1.0.0-preview/TobiCode-macOS-Intel.zip) — CLI en terminal.
-- **macOS Apple Silicon:** [TobiCode-macOS-ARM64.zip](https://github.com/Tobiassl/TobiCode/releases/download/v1.0.0-preview/TobiCode-macOS-ARM64.zip) — CLI en terminal.
-- **Android (Remote):** [TobiCode-Remote.apk](https://github.com/Tobiassl/TobiCode/releases/download/v1.0.0-preview/TobiCode-Remote.apk) — la app para vincular con el PC (solo se vincula desde la edición Desktop de Windows).
-- **[SHA256SUMS.txt](https://github.com/Tobiassl/TobiCode/releases/download/v1.0.0-preview/SHA256SUMS.txt)** — hashes de todos los archivos anteriores. Verifícalos antes del primer uso:
-  - Linux: sha256sum -c SHA256SUMS.txt
-  - macOS: shasum -a 256 -c SHA256SUMS.txt
-  - Windows (PowerShell): Get-FileHash .\TobiCode-Windows-x64.zip
+TobiCode adapta [OpenCode 2.6.7](https://github.com/anomalyco/opencode/tree/v2.6.7) al trabajo de soporte. Conserva el chat y la selección de modelos, y añade lanzadores portables, herramientas de diagnóstico y un cliente Android. Podés llevar la carpeta en un USB con permiso de escritura.
 
-Requisitos: Windows 10/11 x64 (Desktop/CLI/WinPE) · Linux x86_64 con glibc (CLI) · macOS 12+ Intel o Apple Silicon (CLI) · Android 8 o superior (Remote). Sin registro ni cuenta TobiCode: configuras tu propio proveedor de IA dentro de la app.
+- **Rendimiento y red:** revisá CPU, memoria, discos, eventos y conectividad. Los datos SMART y las temperaturas dependen del hardware y de los permisos.
+- **Pantallazos azules:** consultá códigos de parada y buscá volcados de Windows. Un indicio por sí solo no identifica al controlador responsable.
+- **Recuperación:** usá TestDisk o PhotoRec sobre una copia de la imagen del disco. Guardá lo recuperado en otra unidad.
+- **Limpieza:** en Windows podés simular, excluir categorías y confirmar en el chat y en el equipo antes de eliminar temporales o caché DirectX. Papelera y actualizaciones: solo consulta. Linux y macOS: análisis y simulación.
+- **Dictado en español:** Desktop incluye Vosk local. Con el cursor en el mensaje, usá el micrófono o F10. Falta validar la precisión con voz real.
 
-Los binarios de Windows no llevan firma Authenticode de producción y los de macOS no están notarizados: es posible que SmartScreen o Gatekeeper muestren un aviso la primera vez. No desactives las protecciones del sistema; descarga solo desde este repositorio y verifica el hash.
+## ¿Qué edición me conviene?
 
-## Instalación y primer uso
+| Edición | Uso recomendado | Vincula Android |
+|---|---|---|
+| Desktop · Windows | Interfaz gráfica y diagnóstico en el taller | Sí |
+| CLI · Windows | Terminal y herramientas de soporte | No |
+| WinPE · Windows | Rescate experimental en un entorno PE existente | No |
+| CLI · Linux / macOS | Terminal, BSOD y simulación de limpieza | No |
 
-1. Descarga el ZIP de tu plataforma y descomprímelo en una carpeta local (la ruta puede moverse después; conserva siempre la estructura completa).
-2. Windows: abre TobiCode.exe (Desktop), TobiCode-CLI.exe (terminal) o TobiCode-WinPE.exe (rescate). Linux/macOS: abre una terminal en la carpeta y ejecuta ./TobiCode-CLI (si perdió el permiso, chmod +x TobiCode-CLI App/opencode Herramientas/Limpieza).
-3. La primera vez, el perfil se crea dentro de la propia carpeta (Data/). Configura tu proveedor de IA desde la propia aplicación.
-4. Para vincular el móvil (solo Desktop en Windows): abre Ajustes, sección TobiCode Remote, y pulsa Vincular móvil. Escanea el QR con la APK.
-5. Para apoyar el desarrollo: botón «Apoyar TobiCode» en la barra inferior, F9, o el comando /donar en CLI/WinPE.
+<details><summary>TobiCode CLI · terminal de Windows</summary>
 
-## Ejemplos para el chat
+![Sesión de terminal de prueba renderizada desde ANSI](docs/screenshots/CLI.png)
 
-- «Analiza mi disco C: y muéstrame qué espacio puedo recuperar por categorías. No borres nada hasta que te confirme.»
-- «Revisa los eventos del sistema de la última semana y dime si hay errores de hardware.»
-- «Consulta el código de BSOD 0x124 y busca volcados recientes.»
+</details>
 
-## Compatibilidad por edición
+<details><summary>TobiCode WinPE · lanzador de rescate</summary>
 
-| Edición | Plataforma | Superficie | Remote | Estado |
-|---|---|---|---|---|
-| Desktop | Windows x64 | Aplicación | Sí (QR) | Probado en laboratorio |
-| CLI | Windows x64, Linux x64, macOS Intel/ARM | Terminal (TUI) | No | Windows/Linux probados; macOS pendiente de prueba física |
-| Rescate | Windows x64 | WinPE (terminal) | No vincula (solo lectura) | Pendiente de prueba en WinPE físico |
-| Remote | Android 8+ | App móvil | — (se vincula al Desktop) | Probado en laboratorio; pendiente prueba física completa |
+![Salida ANSI del lanzador en laboratorio; arranque físico pendiente](docs/screenshots/WinPE-Rescate.png)
 
-La vinculación móvil solo está disponible en la edición Desktop de Windows. CLI y WinPE no muestran /vincular.
+</details>
 
 ## TobiCode Remote
 
-<p align="center"><img src="docs/logo-remote.png" width="110" alt="Logotipo de TobiCode Remote"></p>
+<img src="docs/logo-remote.png" width="86" alt="TobiCode Remote">
 
-Sigue tus sesiones de TobiCode desde Android: lee el chat, dicta por voz (el borrador lo confirmas tú en el PC antes de enviar), escribe instrucciones y cambia de sesión y de modelo, sin salir del ordenador.
+Desde Android podés leer mensajes recientes, cambiar de sesión o modelo y enviar texto directamente al chat. Las autorizaciones de herramientas siguen en el PC. Remote no ofrece control completo del escritorio.
 
-Vinculación paso a paso:
+1. Instalá la [APK de Remote][apk] en Android 8 o posterior. Abrí una sesión local en **Desktop para Windows**. Usá una red local de confianza o una VPN con ruta IPv4 privada al PC. Si cambia la IP, quizá debas vincular de nuevo. No abras puertos a Internet.
+2. En Ajustes → **TobiCode Remote** → **Vincular móvil**, generá el QR temporal. Escanealo desde Remote. Es de un solo uso y contiene información de conexión: no lo compartas.
+3. Al cerrar Desktop se interrumpe la conexión. La autorización puede persistir al reabrirlo. Para retirarla, elegí **Desvincular móvil** en el PC, especialmente si perdés el teléfono.
 
-1. Instala TobiCode-Remote.apk en el móvil (Android 8+). Es la misma APK de la release, con la misma firma en cada actualización.
-2. En el PC (solo Windows, edición Desktop): Ajustes, TobiCode Remote, «Vincular móvil».
-3. Escanea el QR con la app. El móvil y el PC confirman huella del certificado y canje único; sin PINs visibles ni contraseñas.
-4. Funciona en tu red local y también por VPN con acceso a IP privada. El móvil necesita conexión a Internet o a tu VPN para abrir Revolut/consultar según el caso; la vinculación PC-móvil es privada (TLS con huella verificada por QR).
-5. Cerrar Desktop interrumpe el acceso sin revocar la vinculación; desvincula desde el PC cuando quieras.
+```mermaid
+flowchart TD
+  A[Remote · Android] <-->|TLS · huella del QR| B[Desktop · Windows]
+  B --> C[Chat] --> D[Herramientas según permisos del PC]
+```
 
-En el móvil no verás la IP del PC: solo Vincular/Desvincular y el estado. En CLI y WinPE no existe /vincular por seguridad (solo lectura).
+<details><summary>Ver la pantalla de vinculación en Windows</summary>
 
-<p align="center"><img src="docs/screenshots/Remote.png" width="860" alt="Página de vinculación de TobiCode Remote en Desktop"></p>
-<p align="center"><em>Vinculación desde Desktop: el QR aparece al pulsar «Vincular móvil» (aquí, antes de generarlo).</em></p>
-<!-- apoyo-tobicode -->
-## Apoyar el desarrollo
+![Ajustes de Desktop antes de generar el QR](docs/screenshots/Remote.png)
 
-Si TobiCode te ayudó a resolver una incidencia, podés apoyar su desarrollo con una aportación voluntaria por Revolut. ¡Gracias!
+</details>
 
-[♥ Apoyar con Revolut](https://revolut.me/tobiasslpc) · https://revolut.me/tobiasslpc
+## Ejemplos para el taller
 
-[<img src="docs/revolut.png" width="150" alt="Escaneá para apoyar TobiCode en Revolut">](https://revolut.me/tobiasslpc)
+Probá estas consultas en Windows. Pedí primero un diagnóstico sin cambios y revisá los datos antes de compartirlos.
 
-La aportación es opcional y sin funciones bloqueadas. TobiCode no procesa pagos ni confirma que se hayan completado: el importe y la confirmación los haces tú en Revolut. Sin SDK de pagos, sin backend y sin seguimiento de clics.
-<!-- /apoyo-tobicode -->
+- ¿Qué procesos consumen más CPU y memoria ahora?
+- Consultá el estado SMART del SSD e indicá qué datos faltan.
+- Revisá los eventos críticos disponibles de los últimos siete días.
+- Buscá volcados recientes y explicá el código de parada 0x124.
+- Simulá la limpieza de temporales sin borrar archivos.
+- Revisá la configuración de red y la resolución DNS.
+- ¿Qué herramientas de rescate hay en este USB?
 
-## Soporte técnico profesional
+<details><summary>Ejemplo de borrador en Desktop · sin enviar</summary>
 
-¿Necesitas ayuda con un equipo concreto (reparación, migración, recuperación o puesta a punto)? Escríbeme por el catálogo de WhatsApp Business:
+![Borrador de diagnóstico en un equipo de prueba](docs/screenshots/Draft.png)
 
-[♥ Catálogo de WhatsApp Business](https://wa.me/c/34624329353)
+</details>
 
-Es un canal comercial independiente del proyecto de código abierto: no envíes contraseñas, claves ni datos sensibles por chat.
+## Instalación y configuración
+
+1. Descargá el archivo de tu plataforma y [SHA256SUMS.txt][sha]. Compará los 64 caracteres del resultado con la línea del archivo elegido. Si difieren, detenete.
+
+| Sistema | Verificar antes de extraer |
+|---|---|
+| Windows · PowerShell | `Get-FileHash .\TobiCode-Windows-x64.zip` |
+| Linux | `sha256sum TobiCode-Linux-x64.zip` |
+| macOS | `shasum -a 256 TobiCode-macOS-ARM64.zip` · para Intel, sustituí ARM64 por Intel |
+| APK · PowerShell | `Get-FileHash .\TobiCode-Remote.apk` |
+
+2. Extraé el ZIP completo en una carpeta nueva con permiso de escritura. En Windows abrí `TobiCode.exe`, `TobiCode-CLI.exe` o, en PE, `TobiCode-WinPE.exe`. En Linux/macOS, abrí una terminal en la carpeta y ejecutá `./TobiCode-CLI`. Conservá los permisos de ejecución.
+3. En Desktop abrí Ajustes → Proveedores; en la terminal, F7. Elegí el servicio, completá su autenticación y seleccioná un modelo. Guardá la contraseña maestra en un gestor seguro. Probá primero con datos ficticios.
+
+## Servidores MCP incluidos
+
+MCP conecta el asistente con herramientas. La disponibilidad depende de la edición, del sistema y de los permisos.
+
+| Plataforma | Herramientas |
+|---|---|
+| Windows · Soporte | Rendimiento, servicios, dispositivos, red, eventos y limpieza |
+| Windows · Servidor | Consultas sobre el servidor local |
+| Windows · USB | Rescate, herramientas portables y BSOD |
+| Windows · Browse | Consultas mediante navegador; puede usar la red |
+| Linux / macOS | BSOD y limpieza; esta última requiere Python 3.9+ |
+
+## Compatibilidad y requisitos
+
+- **Windows x64:** Desktop y terminal comprobados en laboratorio. Windows Server, WinPE físico y Sergei Strelec pendientes. No se incluye una imagen de arranque.
+- **Linux x64:** CLI probada en WSL. **macOS Intel y Apple Silicon:** ejecución física pendiente. En ambos ZIP de macOS las herramientas de CGSecurity son Intel; en Apple Silicon pueden requerir Rosetta.
+- **Android 8+:** protocolo probado en laboratorio. Falta validar la APK final con teléfono y PC tras reinicio y por VPN externa.
 
 ## Privacidad y seguridad
 
-- Todo se queda en tu carpeta portable: sesiones, configuración e historiales viven en Data/ dentro de la carpeta del programa. No hay cuenta de TobiCode ni servidor propio.
-- Las credenciales de proveedores se cifran en tu equipo (DPAPI en Windows; Android Keystore en el móvil) y la vinculación Remote usa TLS con huella verificada por QR y canje único.
-- Las peticiones de IA salen únicamente al proveedor que tú configures en la aplicación. Revisa sus políticas de privacidad antes de compartir evidencias de clientes.
-- Los resultados de diagnóstico del MCP de soporte se muestran en tu pantalla y solo van al chat con tu aprobación.
-- Nunca redistribuyas una carpeta Personal usada: contiene tu historial y tu configuración. Para compartir el programa, usa siempre los ZIP públicos de la release.
+Protegé `Data/` y `Workspace/`. El proveedor de IA puede recibir consultas y resultados de herramientas. Usá un perfil por cliente y cifrá la unidad. [Privacidad](PRIVACIDAD.md) · [Seguridad](SECURITY.md).
 
-## Limitaciones y estado
+## Preguntas frecuentes
 
-- Esto es una **preview (1.0.0-preview)**, no una versión estable 1.0.0 publicada.
-- Pendiente de prueba física: WinPE en equipo real, macOS en equipo real y Remote contra un teléfono con VPN externa. Lo marcado como probado lo ha sido en laboratorio.
-- La limpieza en Linux/macOS es solo de análisis y simulación (el borrado automático está deshabilitado por seguridad).
-- Windows sin firma Authenticode de producción; macOS sin notarizar.
-- La pantalla y conexión de la página «TobiCode Remote» en Desktop solo contiene el estado y el interruptor de pantalla activa: quien vincula es el botón «Vincular móvil» de esa misma página.
+**¿Es gratuito?** La descarga es gratuita.
 
-## Licencias y atribuciones
+**¿Necesito una suscripción?** TobiCode no exige suscripción. El proveedor puede cobrar por uso o por plan.
 
-- Base OpenCode 2.6.7 y archivos adaptados: licencia MIT (ver OpenCode-LICENSE.txt en este repositorio y la atribución de Anomaly en AVISOS.md).
-- TestDisk y PhotoRec (CGSecurity), bajo GPL: los paquetes incluyen su código fuente completo (Herramientas/Paquetes) junto a los binarios.
-- Motor de voz Vosk y modelo en español, FFmpeg y demás dependencias: avisos y licencias incluidas en la carpeta Licenses de cada paquete.
-- Los nombres de terceros identifican a sus proyectos; no implican afiliación ni patrocinio. Este repositorio contiene código de integración y parches; no incluye perfiles, datos de usuario ni claves de firma.
+**¿Necesito una clave API?** Depende del proveedor. Algunos permiten iniciar sesión con una cuenta.
 
-## Registro de cambios
+**¿Funciona sin Internet?** Algunas utilidades locales sí. Los modelos alojados en la nube necesitan conexión.
 
-Consulta [CHANGELOG](Documentacion/CHANGELOG.md) y las notas de cada release.
+**¿Puedo usar un pendrive?** Sí, si permite escritura. Mové la carpeta completa con la aplicación cerrada.
 
----
+**¿Funciona en Sergei Strelec?** Incluye un lanzador PE experimental. Falta validar ese entorno.
 
-# English
+**¿Y en Windows Server?** No hay una matriz de versiones comprobada. Probá primero en laboratorio.
 
-**TobiCode Portable & Remote** is a portable AI workspace for IT support technicians, built on [OpenCode](https://github.com/anomalyco/opencode) (MIT). It adds integrated support MCP servers (Windows diagnostics, USB/rescue, code/dump analysis), BSOD analysis, data recovery with TestDisk/PhotoRec, a confirmed-before-delete disk cleanup, offline Spanish dictation, a WinPE rescue launcher, and **TobiCode Remote**, an Android app to follow and drive your PC sessions remotely over your LAN or VPN with QR pairing (Windows Desktop only).
+**¿Puedo usarlo con clientes?** Pedí autorización, comprobá las condiciones de uso y del proveedor, y limitá los datos compartidos.
 
-Downloads (preview 1.0.0-preview): Windows x64 ZIP (Desktop + CLI + WinPE + Remote APK), Linux x64 ZIP (CLI), macOS Intel ZIP (CLI), macOS ARM64 ZIP (CLI), Remote APK for Android, and SHA256SUMS.txt — all on the [releases page](https://github.com/Tobiassl/TobiCode/releases). Unzip, run from the included launcher, and configure your own AI provider inside the app. Windows binaries are unsigned and macOS builds are not notarized yet; verify SHA-256 hashes before first use.
+**¿Dónde quedan las conversaciones?** El perfil portable guarda sesiones en `Data/`. El proveedor puede conservar su propia copia.
 
-Cleanup is preview-first: it shows per-category paths, counts and consequences, lets you include/exclude categories, simulates, and only deletes after your explicit confirmation plus re-validation of every file. On Linux/macOS cleanup is analysis/simulation only. The Recycle Bin and Windows Update caches are inventory-only everywhere.
+**¿Se envían datos a Internet?** Sí, según el proveedor, la navegación y las consultas de red que uses.
 
-Remote pairing: install the APK, open Settings → TobiCode Remote on Windows Desktop, tap «Vincular móvil», and scan the QR. Desktop, CLI and WinPE support is available in Spanish; the CLI/TUI home footer shows MCP status and the support link (F9 or /donar).
+**¿Por qué Windows muestra una advertencia?** Los lanzadores carecen de firma de producción. Verificá el origen y el hash; mantené las protecciones activas.
 
-<!-- apoyo-tobicode -->
-## Support the development
+**¿Es de código abierto?** Las aportaciones propias siguen privadas. Cada componente de terceros mantiene su licencia.
 
-Si TobiCode te ayudó a resolver una incidencia, podés apoyar su desarrollo con una aportación voluntaria por Revolut. ¡Gracias!
+**¿En qué se diferencia de OpenCode?** Añade un perfil portable, diagnóstico, rescate y Remote al entorno de OpenCode.
 
-[♥ Apoyar con Revolut](https://revolut.me/tobiasslpc) · https://revolut.me/tobiasslpc
+**¿Puedo usar el móvil?** Sí, como cliente de la sesión de Desktop Windows, con envío directo al chat.
 
-[<img src="docs/revolut.png" width="150" alt="Escaneá para apoyar TobiCode en Revolut">](https://revolut.me/tobiasslpc)
-<!-- /apoyo-tobicode -->
+**¿Cómo actualizo sin perder datos?** Cerrá la aplicación y hacé una copia cifrada de la carpeta. Extraé la versión nueva aparte. Verificá la compatibilidad del perfil antes de migrar; conservá la copia anterior.
 
-## Professional support
+**¿Cómo colaboro?** [Informá un problema o proponé una mejora](https://github.com/Tobiassl/TobiCode/issues/new/choose) con datos ficticios. Para fallos de seguridad consultá SECURITY.md.
 
-For hands-on help with a specific computer, use the WhatsApp Business catalog: https://wa.me/c/34624329353 — please never send passwords or sensitive data over chat.
+## Limitaciones conocidas
 
-See AVISOS.md for licenses and attributions. This is a preview release (1.0.0-preview), not a stable 1.0.0 publication.
+Esta preview puede fallar. macOS aún no cuenta con notarización. No desactives SmartScreen, Gatekeeper ni el antivirus. Un cambio de cuenta o equipo puede exigir volver a vincular Remote. En una prueba de CLI, al cambiar la ruta la sesión dejó de aparecer en la lista del proyecto, aunque se pudo exportar por identificador. Conservá la ruta original y una copia cifrada.
+
+## Versiones y actualizaciones
+
+Consultá el [historial](CHANGELOG.md) y las [versiones publicadas][all]. El botón verde **Code → Download ZIP** solo descarga la documentación.
+
+## Donaciones
+
+[Apoyar por Revolut][support] es voluntario. No desbloquea funciones. En la aplicación usá F9 o `/donar` en la terminal. Confirmá el destinatario en Revolut.
+
+<a href="https://revolut.me/tobiasslpc"><img src="docs/revolut.png" width="148" alt="Revolut QR"></a>
+
+## Soporte técnico profesional
+
+[Catálogo de WhatsApp Business](https://wa.me/c/34624329353) · Servicios de pago independientes de las donaciones. No envíes credenciales.
+
+## Créditos, licencias y atribuciones
+
+Basado en OpenCode y Rune. La licencia MIT de terceros no se extiende automáticamente a TobiCode. Hay comprobaciones de redistribución pendientes. [Avisos](AVISOS.md) · [Terceros](TERCEROS.md).
+
+[all]: https://github.com/Tobiassl/TobiCode/releases
+[tag]: https://github.com/Tobiassl/TobiCode/releases/tag/v1.0.0-preview
+[support]: https://revolut.me/tobiasslpc
+[win]: https://github.com/Tobiassl/TobiCode/releases/download/v1.0.0-preview/TobiCode-Windows-x64.zip
+[linux]: https://github.com/Tobiassl/TobiCode/releases/download/v1.0.0-preview/TobiCode-Linux-x64.zip
+[intel]: https://github.com/Tobiassl/TobiCode/releases/download/v1.0.0-preview/TobiCode-macOS-Intel.zip
+[arm]: https://github.com/Tobiassl/TobiCode/releases/download/v1.0.0-preview/TobiCode-macOS-ARM64.zip
+[apk]: https://github.com/Tobiassl/TobiCode/releases/download/v1.0.0-preview/TobiCode-Remote.apk
+[sha]: https://github.com/Tobiassl/TobiCode/releases/download/v1.0.0-preview/SHA256SUMS.txt
