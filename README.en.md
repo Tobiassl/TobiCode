@@ -73,6 +73,8 @@ TobiCode adapts [OpenCode 2.6.7](https://github.com/anomalyco/opencode/tree/v2.6
 
 ## TobiCode Remote
 
+[Android dependencies and licenses](docs/Android.md)
+
 <img src="docs/logo-remote.png" width="86" alt="TobiCode Remote">
 
 On Android you can read recent messages, switch sessions or models and send text directly to chat. Tool permissions remain on the PC. Remote does not provide full desktop control.
@@ -171,7 +173,7 @@ Protect `Data/` and `Workspace/`. AI providers may receive prompts and tool outp
 
 **Why might Windows show a warning?** Launchers lack production signatures. Verify the source and hash and keep protections enabled.
 
-**Is it open source?** Original additions remain private. Third-party components retain their licenses.
+**Is it open source?** The development repository is private. Packages contain readable runtime scripts. Third-party components retain their licenses.
 
 **How does it differ from OpenCode?** It adds a portable profile, diagnostics, recovery and Remote to OpenCode.
 
