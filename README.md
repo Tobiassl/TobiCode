@@ -44,12 +44,12 @@ Los resultados del MCP de soporte se muestran primero en tu pantalla y solo se c
 
 La versión pública inicial es una **preview (1.0.0-preview)**. Descarga el paquete de tu plataforma desde la página de releases del repositorio:
 
-- **Windows x64:** TobiCode-Windows-x64.zip — incluye Desktop, CLI, WinPE, herramientas y la APK de Remote.
-- **Linux x64:** TobiCode-Linux-x64.zip — CLI en terminal (requiere Python 3.9+ para el MCP de limpieza).
-- **macOS Intel:** TobiCode-macOS-Intel.zip — CLI en terminal.
-- **macOS Apple Silicon:** TobiCode-macOS-ARM64.zip — CLI en terminal.
-- **Android (Remote):** TobiCode-Remote.apk — la app para vincular con el PC (solo se vincula desde la edición Desktop de Windows).
-- **SHA256SUMS.txt** — hashes de todos los archivos anteriores. Verifícalos antes del primer uso:
+- **Windows x64:** [TobiCode-Windows-x64.zip](https://github.com/Tobiassl/TobiCode/releases/download/v1.0.0-preview/TobiCode-Windows-x64.zip) — incluye Desktop, CLI, WinPE, herramientas y la APK de Remote.
+- **Linux x64:** [TobiCode-Linux-x64.zip](https://github.com/Tobiassl/TobiCode/releases/download/v1.0.0-preview/TobiCode-Linux-x64.zip) — CLI en terminal (requiere Python 3.9+ para el MCP de limpieza).
+- **macOS Intel:** [TobiCode-macOS-Intel.zip](https://github.com/Tobiassl/TobiCode/releases/download/v1.0.0-preview/TobiCode-macOS-Intel.zip) — CLI en terminal.
+- **macOS Apple Silicon:** [TobiCode-macOS-ARM64.zip](https://github.com/Tobiassl/TobiCode/releases/download/v1.0.0-preview/TobiCode-macOS-ARM64.zip) — CLI en terminal.
+- **Android (Remote):** [TobiCode-Remote.apk](https://github.com/Tobiassl/TobiCode/releases/download/v1.0.0-preview/TobiCode-Remote.apk) — la app para vincular con el PC (solo se vincula desde la edición Desktop de Windows).
+- **[SHA256SUMS.txt](https://github.com/Tobiassl/TobiCode/releases/download/v1.0.0-preview/SHA256SUMS.txt)** — hashes de todos los archivos anteriores. Verifícalos antes del primer uso:
   - Linux: sha256sum -c SHA256SUMS.txt
   - macOS: shasum -a 256 -c SHA256SUMS.txt
   - Windows (PowerShell): Get-FileHash .\TobiCode-Windows-x64.zip
