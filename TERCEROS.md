@@ -12,7 +12,7 @@ Revisión de la preview 1.0.0. Los avisos identifican dependencias posibles; con
 | FFmpeg 9.0.2 | OpenTUI 0.9.18 integra FFmpeg mediante enlace estático. LGPL-2.1 o posterior. Fuentes, instrucciones de sustitución y pruebas al final de esta página. |
 | TestDisk / PhotoRec 7.2 | GPL-2.0 o posterior. Los ZIP revisados incluyen lanzadores. Los binarios y bibliotecas de CGSecurity se obtienen mediante [descarga oficial separada](docs/Recuperacion.md). |
 | Remote 1.0.5-preview | [Dependencias Android y licencias](docs/Android.md). Inventario de 22 artefactos originales más OkHttp, Okio y Kotlin stdlib, con SHA-256 de los JAR. En el PC: Go (BSD) y github.com/coder/websocket (MIT); ver `Licenses/Remote-Go.txt` y `Licenses/Remote-WebSocket.txt` en el ZIP. Preservar el texto Apache-2.0, las atribuciones y avisos aplicables. |
-| MCP y Browse | `Private/browse.exe` coincide byte por byte con [@opencode/browse-windows-x64 0.5.1](https://www.npmjs.com/package/@opencode/browse-windows-x64/v/0.5.1). La [licencia MIT](docs/Browse-MIT.txt) permite redistribuir conservando el aviso, idéntico a `Licenses/OpenCode.txt`. La comprobación cubre la copia de fábrica; Browse permite actualizaciones. |
+| MCP y Browse | `Private/browse.exe` coincide byte por byte con [@opencode/browse-windows-x64-baseline 0.5.4](https://www.npmjs.com/package/@opencode/browse-windows-x64-baseline/v/0.5.4). La [licencia MIT](docs/Browse-MIT.txt) permite redistribuir conservando el aviso, idéntico a `Licenses/OpenCode.txt`. La comprobación cubre la copia de fábrica; Browse se actualiza con TobiCode. |
 | Otros componentes | Conservar licencias de Inter, Commit Mono, zlib, LLVM, Zig, WebP y demás bibliotecas según `Licenses/`. Comprobar avisos, atribuciones y restricciones sobre nombres de fuentes antes de modificar o redistribuir. |
 
 ## English
@@ -21,7 +21,7 @@ This is a distribution review, not legal clearance. Notices alone cannot establi
 
 - Revised ZIPs include launchers. Download TestDisk and PhotoRec directly from [CGSecurity](docs/Recuperacion.md).
 - Check MPL file-level source availability and LGPL replacement or relinking rights for the components listed above. OpenTUI describes static FFmpeg linkage. Verify corresponding sources and build materials beyond the upstream URL.
-- [Android dependency and license inventory](docs/Android.md): 22 artifacts matched the build report. The shipped Browse 0.5.1 executable matches the official npm package. Its MIT notice is identical to `Licenses/OpenCode.txt`. Keep it with all copies. Updates require separate review.
+- [Android dependency and license inventory](docs/Android.md): 22 artifacts matched the build report. The shipped Browse 0.5.4 executable matches the official npm package. Its MIT notice is identical to `Licenses/OpenCode.txt`. Keep it with all copies. Updates ship with TobiCode after separate review.
 - These conditions govern the covered components. No new license for original TobiCode additions is granted here.
 
 ## Fuentes de referencia · Source references

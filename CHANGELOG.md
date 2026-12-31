@@ -5,6 +5,10 @@
 **Remote 1.0.5-preview (8).** Historial de chats de la carpeta vinculada, con fecha, cambio de conversación y opción de iniciar un chat nuevo. Actualizá Desktop y Android y volvé a vincularlos.
 
 **Remote 1.0.5-preview (8).** Browse recent chats in the paired folder, switch conversations or start a new one. Update Desktop and Android and pair again.
+**Browse 0.5.4 (Windows).** Browse actualizado a la versión oficial 0.5.4, con relay propio en `localhost:21988` (solo local, sin autoactualización). Vinculá tu navegador desde **Ajustes → Navegador Browse**; un perfil de Chrome mantiene una dirección activa, así que para usarlo junto con OpenCode normal necesitás otro perfil. Detalle en `Documentacion/BROWSE.md` dentro del ZIP de Windows.
+
+**Browse 0.5.4 (Windows).** Browse updated to official 0.5.4, with its own relay on `localhost:21988` (local only, no self-updates). Pair your browser from **Ajustes → Navegador Browse**; one Chrome profile keeps a single active address, so use a separate profile alongside regular OpenCode. See `Documentacion/BROWSE.md` inside the Windows ZIP.
+
 
 **Remote 1.0.4-preview (7).** QR desde Inicio sin iniciar un chat, desvinculación en ambos equipos, historial de preguntas con horas y saltos, formato de texto, capturas y selector de modelo encima del mensaje en Android.
 

@@ -5,7 +5,7 @@
 | Carpeta portable | `Data/` puede guardar sesiones, configuración, registros, caché, credenciales y vínculos. `Workspace/` puede contener documentos e informes. Si usás USB, viajan en esa unidad. |
 | Equipo anfitrión | Pueden quedar temporales, registros del sistema, cachés de controladores o archivos de recuperación. Una ejecución portable puede dejar rastros. |
 | Chat y MCP | Las consultas, fragmentos de archivos y resultados autorizados pueden llegar al proveedor de IA. Revisá sus condiciones de retención. Las rutas, volcados y eventos pueden identificar a personas o equipos. |
-| Red | Browse tiene actualización automática configurada. La navegación y los diagnósticos externos pueden revelar IP y destinos. La opción de red `--internet` puede realizar consultas DNS y TLS a example.com y www.microsoft.com. |
+| Red | Browse se actualiza con TobiCode; su relay escucha solo en el equipo local. La navegación y los diagnósticos externos pueden revelar IP y destinos. La opción de red `--internet` puede realizar consultas DNS y TLS a example.com y www.microsoft.com. |
 | Voz | Desktop utiliza Vosk local. El dictado de Android depende del servicio de voz del dispositivo, que puede procesar audio en línea. El texto enviado pasa al chat. |
 | Remote | El móvil puede recibir los títulos y fechas de los chats locales de la carpeta vinculada y el contenido del chat seleccionado y enviar texto si se lo autorizás. Puede conservar autorización y borradores cifrados en Android Keystore. El QR temporal contiene datos de conexión. Revocá el vínculo desde el PC si perdés el teléfono. |
 
@@ -19,7 +19,7 @@ La limpieza Unix consulta metadatos; el chat puede incluir cantidades, tamaños 
 
 `Data/` can hold settings, sessions, credentials, logs, caches and pairing state. `Workspace/` can contain reports and client files. They travel with the USB drive. System logs, temporary files and driver caches can remain on the host.
 
-AI providers may receive prompts, file excerpts and approved tool output. Check retention terms. Browse is configured for automatic updates. Network diagnostics and browsing may disclose your IP and destinations; `--internet` can contact example.com and www.microsoft.com via DNS and TLS. Unix cleanup can report metadata to chat; local preview avoids sending the inventory. Windows support sharing and deletion confirmations are separate.
+AI providers may receive prompts, file excerpts and approved tool output. Check retention terms. Browse updates ship with TobiCode; its relay listens only on this computer. Network diagnostics and browsing may disclose your IP and destinations; `--internet` can contact example.com and www.microsoft.com via DNS and TLS. Unix cleanup can report metadata to chat; local preview avoids sending the inventory. Windows support sharing and deletion confirmations are separate.
 
 Desktop speech recognition uses local Vosk. Android speech services may process audio online. Sent text can reach the AI provider. Remote can receive chat titles and dates from the paired folder and the selected chat content and send text when authorized. Pairing state and drafts persist encrypted in Android Keystore. Keep the QR private and revoke lost phones on the PC.
 
