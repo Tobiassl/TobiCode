@@ -30,7 +30,7 @@ Asistente de inteligencia artificial portable para diagnóstico, reparación, re
 | [TobiCode-Linux-x64.zip][linux] | 146.4 | CLI · x86_64 |
 | [TobiCode-macOS-Intel.zip][intel] | 128.0 | CLI · Intel |
 | [TobiCode-macOS-ARM64.zip][arm] | 129.9 | CLI · Apple Silicon |
-| [TobiCode-Remote.apk][apk] | 2.4 | Android · 1.0.3-preview |
+| [TobiCode-Remote.apk][apk] | 2.4 | Android · 1.0.4-preview |
 
 [![Apoyar](https://img.shields.io/badge/Apoyar-Revolut-08696e)][support]
 
@@ -77,23 +77,18 @@ TobiCode adapta [OpenCode 2.6.7](https://github.com/anomalyco/opencode/tree/v2.6
 
 <img src="docs/logo-remote.png" width="86" alt="TobiCode Remote">
 
-Desde Android podés leer una sesión local y, si la autorizás, enviar texto. El vínculo comparte un solo chat, dura como máximo ocho horas y se revoca desde el PC. Las autorizaciones de herramientas siguen en el PC. Remote no ofrece control completo del escritorio ni cambio de modelo desde el móvil.
+Desde Android podés leer y escribir en un solo chat durante un máximo de ocho horas. Los permisos de herramientas se aprueban en el PC.
 
-1. Instalá la [APK de Remote][apk] en Android 10 o posterior. Si venías de 1.0.2, actualizala (misma firma) y volvé a vincular. Abrí una sesión local en **Desktop para Windows** y usá una red local de confianza. El acceso por Internet está inactivo en esta compilación: no abras puertos del router.
-2. En Ajustes → **TobiCode Remote** → **Vincular móvil**, escaneá el QR desde Remote y listo. El QR es de un solo uso y caduca en cinco minutos: no lo compartas.
-3. Al cerrar Desktop termina la autorización. Para retirarla, elegí **Desconectar y revocar** en el PC, especialmente si perdés el teléfono. Una tarea local puede seguir en curso y se cancela por separado.
+1. Instalá la [APK de Remote][apk] y abrí **Desktop para Windows** en la misma red local de confianza. Actualizá ambos y volvé a vincularlos. Internet está inactivo; no abras puertos del router.
+2. Pulsá **Vincular** en Inicio o en el chat y escaneá el QR desde Remote. Es de un solo uso, caduca en cinco minutos y da acceso directo: mantenelo privado. Desde Inicio, el primer mensaje del móvil crea una conversación nueva. Desde un chat local, se comparte solo ese chat.
+3. Tocá **Modelo de IA** encima del mensaje para elegir el modelo del próximo envío. Los modelos de pago pueden generar costes. **Historial** permite saltar a tus preguntas de esa conversación, al inicio o al final. Se permiten capturas del chat. Revisá los datos visibles antes de compartirlas.
+4. Usá **Desvincular móvil** en Desktop o **Desvincular** en Android. Sin conexión, cerrá el vínculo también en el PC. Cerrar Desktop termina el acceso. Las tareas ya iniciadas se cancelan por separado.
 
 ```mermaid
 flowchart TD
   A[Remote · Android] <-->|TLS · huella del QR| B[Desktop · Windows]
   B --> C[Chat] --> D[Herramientas según permisos del PC]
 ```
-
-<details><summary>Ver la pantalla de vinculación en Windows</summary>
-
-![Ajustes de Desktop antes de generar el QR](docs/screenshots/Remote.png)
-
-</details>
 
 ## Ejemplos para el taller
 
@@ -143,7 +138,7 @@ MCP conecta el asistente con herramientas. La disponibilidad depende de la edici
 
 - **Windows x64:** Desktop y terminal comprobados en laboratorio. Windows Server, WinPE físico y Sergei Strelec pendientes. No se incluye una imagen de arranque.
 - **Linux x64:** CLI probada en Debian 13 x64 en un contenedor sin privilegios bajo WSL 2. [Red restringida, BSOD, recuperación y contraseña maestra](docs/ESTABILIDAD.md). **macOS Intel y Apple Silicon:** ejecución física pendiente. La descarga opcional de CGSecurity para Mac es Intel; en Apple Silicon puede requerir Rosetta.
-- **Android 10+:** APK 1.0.3-preview instalada y abierta en el POCO; el recorrido completo con sesión real, reinicios y cambio de red sigue pendiente en hardware. Por Internet no está activo.
+- **Android 10+:** APK instalada en el POCO. En pruebas instrumentadas por LAN se verificaron la creación del chat, los envíos, el historial, el cambio de modelo y la desvinculación. Quedan pendientes el escaneo con cámara, los reinicios y el cambio de red.
 
 ## Privacidad y seguridad
 

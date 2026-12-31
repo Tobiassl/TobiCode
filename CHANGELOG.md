@@ -2,6 +2,10 @@
 
 ## [1.0.0-preview](https://github.com/Tobiassl/TobiCode/releases/tag/v1.0.0-preview)
 
+**Remote 1.0.4-preview (7).** QR desde Inicio sin iniciar un chat, desvinculación en ambos equipos, historial de preguntas con horas y saltos, formato de texto, capturas y selector de modelo encima del mensaje en Android.
+
+**Remote 1.0.4-preview (7).** Pair from Home without starting a chat, disconnect on either device, jump to timestamped prompts and select a model above the message box and take screenshots on Android.
+
 **Remote 1.0.3-preview (LAN).** Nuevo vínculo tc3: QR de un solo uso (5 minutos) que se aprueba al mostrarlo en el PC, TLS 1.3 mutuo con identidad de dispositivo en Android Keystore, una sola sesión compartida por hasta ocho horas, reconexión con eventos numerados y acciones sin duplicar. Al actualizar hay que volver a vincular. El acceso por Internet queda inactivo hasta disponer de un relay público. La firma de la APK no cambia.
 
 **Remote 1.0.3-preview (LAN).** New tc3 pairing: single-use QR (5 minutes) approved by showing it on the PC, mutual TLS 1.3 with a device identity in Android Keystore, one shared session for up to eight hours, reconnection with numbered events and no duplicate actions. Updating requires pairing again. Internet access stays inactive until a public relay is available. The APK signing identity is unchanged.

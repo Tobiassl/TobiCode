@@ -30,7 +30,7 @@ Portable AI assistant for IT diagnostics, troubleshooting, system recovery and r
 | [TobiCode-Linux-x64.zip][linux] | 146.4 | CLI · x86_64 |
 | [TobiCode-macOS-Intel.zip][intel] | 128.0 | CLI · Intel |
 | [TobiCode-macOS-ARM64.zip][arm] | 129.9 | CLI · Apple Silicon |
-| [TobiCode-Remote.apk][apk] | 2.4 | Android · 1.0.3-preview |
+| [TobiCode-Remote.apk][apk] | 2.4 | Android · 1.0.4-preview |
 
 [![Support](https://img.shields.io/badge/Support-Revolut-08696e)][support]
 
@@ -77,23 +77,18 @@ TobiCode adapts [OpenCode 2.6.7](https://github.com/anomalyco/opencode/tree/v2.6
 
 <img src="docs/logo-remote.png" width="86" alt="TobiCode Remote">
 
-On Android you can read one local session and, if authorized, send text. Pairing shares a single chat, lasts at most eight hours and is revoked from the PC. Tool permissions remain on the PC. Remote provides no full desktop control or model switching from the phone.
+On Android you can read and write in one chat for up to eight hours. Tool approvals stay on the PC.
 
-1. Install the [Remote APK][apk] on Android 10 or later. Coming from 1.0.2, update it (same signature) and pair again. Open a local session in **Windows Desktop** and use a trusted LAN. Internet access is inactive in this build: do not open router ports.
-2. In Settings → **TobiCode Remote** → **Pair phone**, scan the QR in Remote and you are done. The QR is single-use and expires in five minutes: keep it private.
-3. Closing Desktop ends the authorization. Use **Disconnect and revoke** on the PC to withdraw access, especially if you lose the phone. A local task may keep running and is cancelled separately.
+1. Install the [Remote APK][apk] and open **Windows Desktop** on the same trusted LAN. Update both and pair again. Internet access is inactive; keep router ports closed.
+2. Select **Vincular** on Home or in a local chat and scan the QR in Remote. Keep it private: it grants direct access once and expires in five minutes. From Home, the first mobile message creates a new chat. From a local chat, only that conversation is shared.
+3. Tap **Modelo de IA** above the input to choose the model for your next message. Paid models may incur charges. **Historial** jumps to your prompts, the start or the end of that chat. Screenshots are enabled. Check for private information before sharing.
+4. Use **Desvincular móvil** on Desktop or **Desvincular** on Android. If offline, also disconnect on the PC. Closing Desktop ends access. Cancel running tasks separately.
 
 ```mermaid
 flowchart TD
   A[Remote · Android] <-->|TLS · QR fingerprint| B[Desktop · Windows]
   B --> C[Chat] --> D[Tools subject to PC permissions]
 ```
-
-<details><summary>View the Windows pairing screen</summary>
-
-![Desktop settings before generating the QR code](docs/screenshots/Remote.png)
-
-</details>
 
 ## Examples for technicians
 
@@ -143,7 +138,7 @@ MCP connects the assistant to tools. Availability depends on edition, system and
 
 - **Windows x64:** Desktop and terminal tested in the lab. Windows Server, physical WinPE and Sergei Strelec pending. No boot image is included.
 - **Linux x64:** CLI tested on Debian 13 x64 in an unprivileged container on WSL 2. [Restricted networking, BSOD, recovery and master password](docs/STABILITY.md). **Intel and Apple Silicon Macs:** hardware testing pending. The optional Mac download from CGSecurity is for Intel; Apple Silicon may require Rosetta.
-- **Android 10+:** the 1.0.3-preview APK is installed and launches on the test phone; a full session on hardware, restarts and network switching remain pending. Internet access is inactive.
+- **Android 10+:** APK installed on the POCO. Instrumented LAN tests covered chat creation, sending, history, model switching and unlinking. Camera scanning, restarts and network switching remain pending.
 
 ## Privacy and security
 

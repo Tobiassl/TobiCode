@@ -9,7 +9,7 @@
 | Voz | Desktop utiliza Vosk local. El dictado de Android depende del servicio de voz del dispositivo, que puede procesar audio en línea. El texto enviado pasa al chat. |
 | Remote | El móvil puede recibir el chat de la única sesión compartida y enviar texto si se lo autorizás. Puede conservar autorización y borradores cifrados en Android Keystore. El QR temporal contiene datos de conexión. Revocá el vínculo desde el PC si perdés el teléfono. |
 
-La contraseña maestra protege valores de credenciales del perfil; no cifra todas las conversaciones. En Windows, Remote usa DPAPI del usuario actual para su estado. Copiar la carpeta a otra cuenta o equipo puede exigir volver a vincular. Tras cambiar la ruta, revisá proyectos y herramientas que guarden rutas absolutas.
+La contraseña maestra protege valores de credenciales del perfil; no cifra todas las conversaciones. El vínculo de Desktop reside en memoria. Android permite capturas y conserva el borrador al desvincular. Copiar la carpeta a otra cuenta o equipo puede exigir volver a vincular. Tras cambiar la ruta, revisá proyectos y herramientas que guarden rutas absolutas.
 
 **Trabajo con clientes:** obtené permiso, separá perfiles, cifrá el soporte y sus copias, y revisá cada resultado antes de compartirlo. No adjuntes perfiles, volcados, imágenes de disco, archivos de configuración, QR ni registros sin depurar. Al terminar, desvinculá el móvil y acordá la conservación o eliminación de datos.
 
@@ -23,4 +23,4 @@ AI providers may receive prompts, file excerpts and approved tool output. Check 
 
 Desktop speech recognition uses local Vosk. Android speech services may process audio online. Sent text can reach the AI provider. Remote can receive the shared session chat and send text when authorized. Pairing state and drafts persist encrypted in Android Keystore. Keep the QR private and revoke lost phones on the PC.
 
-The master password protects credential values, not the whole profile. Remote uses Windows current-user DPAPI. Moving computers or accounts may require pairing again. Check stored paths after moving. Get client permission, isolate profiles, encrypt storage and backups, review outgoing results and agree on retention. Never share raw logs, profiles, dumps, disk images or QR codes.
+The master password protects credential values, not the whole profile. Desktop pairing lives in memory. Android allows screenshots and keeps drafts after unlinking. Moving computers or accounts may require pairing again. Check stored paths after moving. Get client permission, isolate profiles, encrypt storage and backups, review outgoing results and agree on retention. Never share raw logs, profiles, dumps, disk images or QR codes.
