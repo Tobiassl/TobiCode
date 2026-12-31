@@ -4,7 +4,7 @@
 
 Indicá versión, edición, sistema, impacto y reproducción mínima con datos ficticios. Omití claves, perfiles, QR, registros completos y datos de clientes. Si se filtró una credencial, revocala y reemplazala en el proveedor. Para Remote, desvinculá desde Desktop.
 
-La versión evaluada es `1.0.0-preview` con Remote `1.0.2-preview`. Descargá desde [Releases](https://github.com/Tobiassl/TobiCode/releases) y verificá SHA-256. Una suma coincidente comprueba integridad respecto al manifiesto; no sustituye una firma ni un análisis de seguridad. Mantené activas las protecciones del sistema.
+La versión evaluada es `1.0.0-preview` con Remote `1.0.3-preview`. Descargá desde [Releases](https://github.com/Tobiassl/TobiCode/releases) y verificá SHA-256. Una suma coincidente comprueba integridad respecto al manifiesto; no sustituye una firma ni un análisis de seguridad. Mantené activas las protecciones del sistema.
 
 ## English
 

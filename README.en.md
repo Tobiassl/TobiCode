@@ -26,11 +26,11 @@ Portable AI assistant for IT diagnostics, troubleshooting, system recovery and r
 
 | ZIP / APK | MiB | Includes |
 |---|---:|---|
-| [TobiCode-Windows-x64.zip][win] | 293.2 | Desktop, CLI, WinPE, Remote APK |
+| [TobiCode-Windows-x64.zip][win] | 302.0 | Desktop, CLI, WinPE, Remote APK |
 | [TobiCode-Linux-x64.zip][linux] | 146.4 | CLI · x86_64 |
 | [TobiCode-macOS-Intel.zip][intel] | 128.0 | CLI · Intel |
 | [TobiCode-macOS-ARM64.zip][arm] | 129.9 | CLI · Apple Silicon |
-| [TobiCode-Remote.apk][apk] | 2.0 | Android · 1.0.2-preview |
+| [TobiCode-Remote.apk][apk] | 2.4 | Android · 1.0.3-preview |
 
 [![Support](https://img.shields.io/badge/Support-Revolut-08696e)][support]
 
@@ -77,11 +77,11 @@ TobiCode adapts [OpenCode 2.6.7](https://github.com/anomalyco/opencode/tree/v2.6
 
 <img src="docs/logo-remote.png" width="86" alt="TobiCode Remote">
 
-On Android you can read recent messages, switch sessions or models and send text directly to chat. Tool permissions remain on the PC. Remote does not provide full desktop control.
+On Android you can read one local session and, if authorized, send text. Pairing shares a single chat, lasts at most eight hours and is revoked from the PC. Tool permissions remain on the PC. Remote provides no full desktop control or model switching from the phone.
 
-1. Install the [Remote APK][apk] on Android 8 or later. Open a local session in **Windows Desktop**. Use a trusted LAN or a VPN with a private IPv4 route to the PC. IP changes may require pairing again. Keep ports closed to the public internet.
-2. In Settings → **TobiCode Remote**, select the phone pairing option to generate a temporary QR code. Scan it in Remote. It contains connection details and works once. Keep it private.
-3. Closing Desktop stops the connection. Authorization can persist across restarts. Use the unpair option on the PC to revoke access, especially if you lose the phone.
+1. Install the [Remote APK][apk] on Android 10 or later. Coming from 1.0.2, update it (same signature) and pair again. Open a local session in **Windows Desktop** and use a trusted LAN. Internet access is inactive in this build: do not open router ports.
+2. In Settings → **TobiCode Remote** → **Pair phone**, choose **Connect phone by LAN**. Scan the QR in Remote and compare the six digits on both devices before approving on the PC. The QR is single-use and expires in two minutes: keep it private.
+3. Closing Desktop ends the authorization. Use **Disconnect and revoke** on the PC to withdraw access, especially if you lose the phone. A local task may keep running and is cancelled separately.
 
 ```mermaid
 flowchart TD
@@ -143,7 +143,7 @@ MCP connects the assistant to tools. Availability depends on edition, system and
 
 - **Windows x64:** Desktop and terminal tested in the lab. Windows Server, physical WinPE and Sergei Strelec pending. No boot image is included.
 - **Linux x64:** CLI tested on Debian 13 x64 in an unprivileged container on WSL 2. [Restricted networking, BSOD, recovery and master password](docs/STABILITY.md). **Intel and Apple Silicon Macs:** hardware testing pending. The optional Mac download from CGSecurity is for Intel; Apple Silicon may require Rosetta.
-- **Android 8+:** protocol tested in the lab. The final APK still needs phone and PC restart testing and verification over an external VPN.
+- **Android 10+:** the 1.0.3-preview APK is installed and launches on the test phone; a full session on hardware, restarts and network switching remain pending. Internet access is inactive.
 
 ## Privacy and security
 

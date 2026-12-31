@@ -2,9 +2,13 @@
 
 ## [1.0.0-preview](https://github.com/Tobiassl/TobiCode/releases/tag/v1.0.0-preview)
 
-**[Estabilidad en Debian 13 x64](docs/ESTABILIDAD.md).** El motor Unix conserva informes parciales con Netlink restringido, distingue evidencias BSOD fallidas y permite introducir la contraseña maestra al importar desde una terminal. Los lanzadores indican cómo obtener y verificar el paquete de recuperación. Remote conserva su versión y firma.
+**Remote 1.0.3-preview (LAN).** Nuevo vínculo tc3: QR de un solo uso (2 minutos), código de seis dígitos aprobado en el PC, TLS 1.3 mutuo con identidad de dispositivo en Android Keystore, una sola sesión compartida por hasta ocho horas, reconexión con eventos numerados y acciones sin duplicar. Al actualizar hay que volver a vincular. El acceso por Internet queda inactivo hasta disponer de un relay público. La firma de la APK no cambia.
 
-**[Debian 13 x64 stability](docs/STABILITY.md).** The Unix engine retains partial reports under Netlink restrictions, distinguishes unreadable BSOD evidence and prompts for the master password when importing from a terminal. Recovery launchers explain how to obtain and verify the archive. Remote version and signing identity are unchanged.
+**Remote 1.0.3-preview (LAN).** New tc3 pairing: single-use QR (2 minutes), six-digit code approved on the PC, mutual TLS 1.3 with a device identity in Android Keystore, one shared session for up to eight hours, reconnection with numbered events and no duplicate actions. Updating requires pairing again. Internet access stays inactive until a public relay is available. The APK signing identity is unchanged.
+
+**[Estabilidad en Debian 13 x64](docs/ESTABILIDAD.md).** El motor Unix conserva informes parciales con Netlink restringido, distingue evidencias BSOD fallidas y permite introducir la contraseña maestra al importar desde una terminal. Los lanzadores indican cómo obtener y verificar el paquete de recuperación. Remote se actualiza a 1.0.3-preview (ver arriba).
+
+**[Debian 13 x64 stability](docs/STABILITY.md).** The Unix engine retains partial reports under Netlink restrictions, distinguishes unreadable BSOD evidence and prompts for the master password when importing from a terminal. Recovery launchers explain how to obtain and verify the archive. Remote is updated to 1.0.3-preview (see above).
 
 **Revisión de los ZIP · ZIP refresh.** TestDisk y PhotoRec pasan a descarga separada. Se actualizan avisos y sumas sin cambiar los ejecutables. / TestDisk and PhotoRec are now separate downloads. Notices and checksums updated; executables unchanged.
 

@@ -1,10 +1,10 @@
-# TobiCode Remote · Android 1.0.2-preview (4)
+# TobiCode Remote · Android 1.0.3-preview (5)
 
 [Apache License 2.0](Apache-2.0.txt) · [Terceros / Third parties](../TERCEROS.md)
 
-El informe de compilación incluye 22 artefactos cotejados con SHA-256 y cuatro entradas de metadatos. Los POM declaran Apache-2.0 directamente o por herencia de los POM de Guava y ZXing. Se conserva el aviso Apache encontrado en los archivos. Este inventario acompaña la descarga independiente; no modifica la APK firmada.
+La versión 1.0.3-preview usa un vínculo LAN nuevo (tc3) para una sola sesión, con aprobación por código en el PC, TLS 1.3 mutuo e identidad de dispositivo en Android Keystore. El acceso por Internet está inactivo en esta compilación. Actualizar desde 1.0.2 exige volver a vincular. El informe de compilación original incluye 22 artefactos cotejados con SHA-256 y cuatro entradas de metadatos; se agregan OkHttp, Okio y Kotlin stdlib a continuación. Los POM declaran Apache-2.0 directamente o por herencia de los POM de Guava y ZXing. Se conserva el aviso Apache encontrado en los archivos. Este inventario acompaña la descarga independiente; no modifica la APK firmada.
 
-The build report lists 22 SHA-256 matched artifacts and four metadata entries. Maven descriptors declare Apache-2.0 directly or through the Guava and ZXing parent descriptors. The Apache license is provided alongside this inventory for the standalone download. The signed APK is unchanged.
+Version 1.0.3-preview uses new LAN pairing (tc3) for a single session, with on-PC code approval, mutual TLS 1.3 and a device identity in Android Keystore. Internet access is inactive in this build. Updating from 1.0.2 requires pairing again. The original build report lists 22 SHA-256 matched artifacts and four metadata entries; OkHttp, Okio and Kotlin stdlib are added below. Maven descriptors declare Apache-2.0 directly or through the Guava and ZXing parent descriptors. The Apache license is provided alongside this inventory for the standalone download. The signed APK is unchanged.
 
 | Maven | Version | Tipo / Type |
 |---|---|---|
@@ -34,3 +34,6 @@ The build report lists 22 SHA-256 matched artifacts and four metadata entries. M
 | `androidx.versionedparcelable:versionedparcelable` | 1.1.1 | SHA-256 |
 | `com.journeyapps:zxing-android-embedded` | 4.3.0 | SHA-256 |
 | `com.google.zxing:core` | 3.5.3 | SHA-256 |
+| `com.squareup.okhttp3:okhttp` | 4.12.0 | SHA-256 `b1050081b14bb7a3a7e55a4d3ef01b5dcfabc453b4573a4fc019767191d5f4e0` |
+| `com.squareup.okio:okio-jvm` | 3.6.0 | SHA-256 `67543f0736fc422ae927ed0e504b98bc5e269fda0d3500579337cb713da28412` |
+| `org.jetbrains.kotlin:kotlin-stdlib` | 1.9.10 | SHA-256 `55e989c512b80907799f854309f3bc7782c5b3d13932442d0379d5c472711504` |

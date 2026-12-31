@@ -26,11 +26,11 @@ Asistente de inteligencia artificial portable para diagnóstico, reparación, re
 
 | ZIP / APK | MiB | Incluye |
 |---|---:|---|
-| [TobiCode-Windows-x64.zip][win] | 293.2 | Desktop, CLI, WinPE, Remote APK |
+| [TobiCode-Windows-x64.zip][win] | 302.0 | Desktop, CLI, WinPE, Remote APK |
 | [TobiCode-Linux-x64.zip][linux] | 146.4 | CLI · x86_64 |
 | [TobiCode-macOS-Intel.zip][intel] | 128.0 | CLI · Intel |
 | [TobiCode-macOS-ARM64.zip][arm] | 129.9 | CLI · Apple Silicon |
-| [TobiCode-Remote.apk][apk] | 2.0 | Android · 1.0.2-preview |
+| [TobiCode-Remote.apk][apk] | 2.4 | Android · 1.0.3-preview |
 
 [![Apoyar](https://img.shields.io/badge/Apoyar-Revolut-08696e)][support]
 
@@ -77,11 +77,11 @@ TobiCode adapta [OpenCode 2.6.7](https://github.com/anomalyco/opencode/tree/v2.6
 
 <img src="docs/logo-remote.png" width="86" alt="TobiCode Remote">
 
-Desde Android podés leer mensajes recientes, cambiar de sesión o modelo y enviar texto directamente al chat. Las autorizaciones de herramientas siguen en el PC. Remote no ofrece control completo del escritorio.
+Desde Android podés leer una sesión local y, si la autorizás, enviar texto. El vínculo comparte un solo chat, dura como máximo ocho horas y se revoca desde el PC. Las autorizaciones de herramientas siguen en el PC. Remote no ofrece control completo del escritorio ni cambio de modelo desde el móvil.
 
-1. Instalá la [APK de Remote][apk] en Android 8 o posterior. Abrí una sesión local en **Desktop para Windows**. Usá una red local de confianza o una VPN con ruta IPv4 privada al PC. Si cambia la IP, quizá debas vincular de nuevo. No abras puertos a Internet.
-2. En Ajustes → **TobiCode Remote** → **Vincular móvil**, generá el QR temporal. Escanealo desde Remote. Es de un solo uso y contiene información de conexión: no lo compartas.
-3. Al cerrar Desktop se interrumpe la conexión. La autorización puede persistir al reabrirlo. Para retirarla, elegí **Desvincular móvil** en el PC, especialmente si perdés el teléfono.
+1. Instalá la [APK de Remote][apk] en Android 10 o posterior. Si venías de 1.0.2, actualizala (misma firma) y volvé a vincular. Abrí una sesión local en **Desktop para Windows** y usá una red local de confianza. El acceso por Internet está inactivo en esta compilación: no abras puertos del router.
+2. En Ajustes → **TobiCode Remote** → **Vincular móvil**, elegí **Conectar móvil por LAN**. Escaneá el QR desde Remote y compará los seis dígitos en ambos equipos antes de aprobar en el PC. El QR es de un solo uso y caduca en dos minutos: no lo compartas.
+3. Al cerrar Desktop termina la autorización. Para retirarla, elegí **Desconectar y revocar** en el PC, especialmente si perdés el teléfono. Una tarea local puede seguir en curso y se cancela por separado.
 
 ```mermaid
 flowchart TD
@@ -143,7 +143,7 @@ MCP conecta el asistente con herramientas. La disponibilidad depende de la edici
 
 - **Windows x64:** Desktop y terminal comprobados en laboratorio. Windows Server, WinPE físico y Sergei Strelec pendientes. No se incluye una imagen de arranque.
 - **Linux x64:** CLI probada en Debian 13 x64 en un contenedor sin privilegios bajo WSL 2. [Red restringida, BSOD, recuperación y contraseña maestra](docs/ESTABILIDAD.md). **macOS Intel y Apple Silicon:** ejecución física pendiente. La descarga opcional de CGSecurity para Mac es Intel; en Apple Silicon puede requerir Rosetta.
-- **Android 8+:** protocolo probado en laboratorio. Falta validar la APK final con teléfono y PC tras reinicio y por VPN externa.
+- **Android 10+:** APK 1.0.3-preview instalada y abierta en el POCO; el recorrido completo con sesión real, reinicios y cambio de red sigue pendiente en hardware. Por Internet no está activo.
 
 ## Privacidad y seguridad
 
