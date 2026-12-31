@@ -142,7 +142,7 @@ MCP conecta el asistente con herramientas. La disponibilidad depende de la edici
 ## Compatibilidad y requisitos
 
 - **Windows x64:** Desktop y terminal comprobados en laboratorio. Windows Server, WinPE físico y Sergei Strelec pendientes. No se incluye una imagen de arranque.
-- **Linux x64:** CLI probada en WSL. **macOS Intel y Apple Silicon:** ejecución física pendiente. La descarga opcional de CGSecurity para Mac es Intel; en Apple Silicon puede requerir Rosetta.
+- **Linux x64:** CLI probada en Debian 13 x64 en un contenedor sin privilegios bajo WSL 2. [Red restringida, BSOD, recuperación y contraseña maestra](docs/ESTABILIDAD.md). **macOS Intel y Apple Silicon:** ejecución física pendiente. La descarga opcional de CGSecurity para Mac es Intel; en Apple Silicon puede requerir Rosetta.
 - **Android 8+:** protocolo probado en laboratorio. Falta validar la APK final con teléfono y PC tras reinicio y por VPN externa.
 
 ## Privacidad y seguridad

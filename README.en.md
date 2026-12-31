@@ -142,7 +142,7 @@ MCP connects the assistant to tools. Availability depends on edition, system and
 ## Compatibility and requirements
 
 - **Windows x64:** Desktop and terminal tested in the lab. Windows Server, physical WinPE and Sergei Strelec pending. No boot image is included.
-- **Linux x64:** CLI tested in WSL. **Intel and Apple Silicon Macs:** hardware testing pending. The optional Mac download from CGSecurity is for Intel; Apple Silicon may require Rosetta.
+- **Linux x64:** CLI tested on Debian 13 x64 in an unprivileged container on WSL 2. [Restricted networking, BSOD, recovery and master password](docs/STABILITY.md). **Intel and Apple Silicon Macs:** hardware testing pending. The optional Mac download from CGSecurity is for Intel; Apple Silicon may require Rosetta.
 - **Android 8+:** protocol tested in the lab. The final APK still needs phone and PC restart testing and verification over an external VPN.
 
 ## Privacy and security
