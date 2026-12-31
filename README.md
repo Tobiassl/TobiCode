@@ -26,10 +26,10 @@ Asistente de inteligencia artificial portable para diagnóstico, reparación, re
 
 | ZIP / APK | MiB | Incluye |
 |---|---:|---|
-| [TobiCode-Windows-x64.zip][win] | 319.9 | Desktop, CLI, WinPE, Remote APK |
-| [TobiCode-Linux-x64.zip][linux] | 149.5 | CLI · x86_64 |
-| [TobiCode-macOS-Intel.zip][intel] | 129.7 | CLI · Intel |
-| [TobiCode-macOS-ARM64.zip][arm] | 131.6 | CLI · Apple Silicon |
+| [TobiCode-Windows-x64.zip][win] | 293.2 | Desktop, CLI, WinPE, Remote APK |
+| [TobiCode-Linux-x64.zip][linux] | 146.4 | CLI · x86_64 |
+| [TobiCode-macOS-Intel.zip][intel] | 128.0 | CLI · Intel |
+| [TobiCode-macOS-ARM64.zip][arm] | 129.9 | CLI · Apple Silicon |
 | [TobiCode-Remote.apk][apk] | 2.0 | Android · 1.0.2-preview |
 
 [![Apoyar](https://img.shields.io/badge/Apoyar-Revolut-08696e)][support]
@@ -46,7 +46,7 @@ TobiCode adapta [OpenCode 2.6.7](https://github.com/anomalyco/opencode/tree/v2.6
 
 - **Rendimiento y red:** revisá CPU, memoria, discos, eventos y conectividad. Los datos SMART y las temperaturas dependen del hardware y de los permisos.
 - **Pantallazos azules:** consultá códigos de parada y buscá volcados de Windows. Un indicio por sí solo no identifica al controlador responsable.
-- **Recuperación:** usá TestDisk o PhotoRec sobre una copia de la imagen del disco. Guardá lo recuperado en otra unidad.
+- **Recuperación:** [descargá TestDisk y PhotoRec por separado](docs/Recuperacion.md). Usalos sobre una copia de la imagen del disco. Guardá lo recuperado en otra unidad.
 - **Limpieza:** en Windows podés simular, excluir categorías y confirmar en el chat y en el equipo antes de eliminar temporales o caché DirectX. Papelera y actualizaciones: solo consulta. Linux y macOS: análisis y simulación.
 - **Dictado en español:** Desktop incluye Vosk local. Con el cursor en el mensaje, usá el micrófono o F10. Falta validar la precisión con voz real.
 
@@ -142,7 +142,7 @@ MCP conecta el asistente con herramientas. La disponibilidad depende de la edici
 ## Compatibilidad y requisitos
 
 - **Windows x64:** Desktop y terminal comprobados en laboratorio. Windows Server, WinPE físico y Sergei Strelec pendientes. No se incluye una imagen de arranque.
-- **Linux x64:** CLI probada en WSL. **macOS Intel y Apple Silicon:** ejecución física pendiente. En ambos ZIP de macOS las herramientas de CGSecurity son Intel; en Apple Silicon pueden requerir Rosetta.
+- **Linux x64:** CLI probada en WSL. **macOS Intel y Apple Silicon:** ejecución física pendiente. La descarga opcional de CGSecurity para Mac es Intel; en Apple Silicon puede requerir Rosetta.
 - **Android 8+:** protocolo probado en laboratorio. Falta validar la APK final con teléfono y PC tras reinicio y por VPN externa.
 
 ## Privacidad y seguridad
