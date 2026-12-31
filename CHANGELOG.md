@@ -2,6 +2,10 @@
 
 ## [1.0.0-preview](https://github.com/Tobiassl/TobiCode/releases/tag/v1.0.0-preview)
 
+**Remote 1.0.5-preview (8).** Historial de chats de la carpeta vinculada, con fecha, cambio de conversación y opción de iniciar un chat nuevo. Actualizá Desktop y Android y volvé a vincularlos.
+
+**Remote 1.0.5-preview (8).** Browse recent chats in the paired folder, switch conversations or start a new one. Update Desktop and Android and pair again.
+
 **Remote 1.0.4-preview (7).** QR desde Inicio sin iniciar un chat, desvinculación en ambos equipos, historial de preguntas con horas y saltos, formato de texto, capturas y selector de modelo encima del mensaje en Android.
 
 **Remote 1.0.4-preview (7).** Pair from Home without starting a chat, disconnect on either device, jump to timestamped prompts and select a model above the message box and take screenshots on Android.

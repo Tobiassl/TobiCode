@@ -30,7 +30,7 @@ Asistente de inteligencia artificial portable para diagnóstico, reparación, re
 | [TobiCode-Linux-x64.zip][linux] | 146.4 | CLI · x86_64 |
 | [TobiCode-macOS-Intel.zip][intel] | 128.0 | CLI · Intel |
 | [TobiCode-macOS-ARM64.zip][arm] | 129.9 | CLI · Apple Silicon |
-| [TobiCode-Remote.apk][apk] | 2.4 | Android · 1.0.4-preview |
+| [TobiCode-Remote.apk][apk] | 2.4 | Android · 1.0.5-preview |
 
 [![Apoyar](https://img.shields.io/badge/Apoyar-Revolut-08696e)][support]
 
@@ -77,11 +77,11 @@ TobiCode adapta [OpenCode 2.6.7](https://github.com/anomalyco/opencode/tree/v2.6
 
 <img src="docs/logo-remote.png" width="86" alt="TobiCode Remote">
 
-Desde Android podés leer y escribir en un solo chat durante un máximo de ocho horas. Los permisos de herramientas se aprueban en el PC.
+Desde Android podés leer y escribir en los chats de la carpeta vinculada durante un máximo de ocho horas. Los permisos de herramientas se aprueban en el PC.
 
 1. Instalá la [APK de Remote][apk] y abrí **Desktop para Windows** en la misma red local de confianza. Actualizá ambos y volvé a vincularlos. Internet está inactivo; no abras puertos del router.
-2. Pulsá **Vincular** en Inicio o en el chat y escaneá el QR desde Remote. Es de un solo uso, caduca en cinco minutos y da acceso directo: mantenelo privado. Desde Inicio, el primer mensaje del móvil crea una conversación nueva. Desde un chat local, se comparte solo ese chat.
-3. Tocá **Modelo de IA** encima del mensaje para elegir el modelo del próximo envío. Los modelos de pago pueden generar costes. **Historial** permite saltar a tus preguntas de esa conversación, al inicio o al final. Se permiten capturas del chat. Revisá los datos visibles antes de compartirlas.
+2. Pulsá **Vincular** en Inicio o en el chat y escaneá el QR desde Remote. Es de un solo uso, caduca en cinco minutos y da acceso directo: mantenelo privado. Desde Inicio, el primer mensaje del móvil crea una conversación nueva. Desde un chat local, ese chat aparece primero.
+3. Tocá **Modelo de IA** encima del mensaje para elegir el modelo del próximo envío. Los modelos de pago pueden generar costes. **Historial** muestra los 500 chats locales más recientes de la carpeta vinculada. Elegí uno para abrirlo en ambos equipos o pulsá **Nuevo chat**. Se permiten capturas del chat. Revisá los datos visibles antes de compartirlas.
 4. Usá **Desvincular móvil** en Desktop o **Desvincular** en Android. Sin conexión, cerrá el vínculo también en el PC. Cerrar Desktop termina el acceso. Las tareas ya iniciadas se cancelan por separado.
 
 ```mermaid

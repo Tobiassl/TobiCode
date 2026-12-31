@@ -30,7 +30,7 @@ Portable AI assistant for IT diagnostics, troubleshooting, system recovery and r
 | [TobiCode-Linux-x64.zip][linux] | 146.4 | CLI · x86_64 |
 | [TobiCode-macOS-Intel.zip][intel] | 128.0 | CLI · Intel |
 | [TobiCode-macOS-ARM64.zip][arm] | 129.9 | CLI · Apple Silicon |
-| [TobiCode-Remote.apk][apk] | 2.4 | Android · 1.0.4-preview |
+| [TobiCode-Remote.apk][apk] | 2.4 | Android · 1.0.5-preview |
 
 [![Support](https://img.shields.io/badge/Support-Revolut-08696e)][support]
 
@@ -77,11 +77,11 @@ TobiCode adapts [OpenCode 2.6.7](https://github.com/anomalyco/opencode/tree/v2.6
 
 <img src="docs/logo-remote.png" width="86" alt="TobiCode Remote">
 
-On Android you can read and write in one chat for up to eight hours. Tool approvals stay on the PC.
+On Android you can read and write in chats from the paired folder for up to eight hours. Tool approvals stay on the PC.
 
 1. Install the [Remote APK][apk] and open **Windows Desktop** on the same trusted LAN. Update both and pair again. Internet access is inactive; keep router ports closed.
-2. Select **Vincular** on Home or in a local chat and scan the QR in Remote. Keep it private: it grants direct access once and expires in five minutes. From Home, the first mobile message creates a new chat. From a local chat, only that conversation is shared.
-3. Tap **Modelo de IA** above the input to choose the model for your next message. Paid models may incur charges. **Historial** jumps to your prompts, the start or the end of that chat. Screenshots are enabled. Check for private information before sharing.
+2. Select **Vincular** on Home or in a local chat and scan the QR in Remote. Keep it private: it grants direct access once and expires in five minutes. From Home, the first mobile message creates a new chat. From a local chat, that conversation opens first.
+3. Tap **Modelo de IA** above the input to choose the model for your next message. Paid models may incur charges. **Historial** lists up to 500 recent local chats in the paired folder. Select one to open it on both devices or tap **Nuevo chat**. Screenshots are enabled. Check for private information before sharing.
 4. Use **Desvincular móvil** on Desktop or **Desvincular** on Android. If offline, also disconnect on the PC. Closing Desktop ends access. Cancel running tasks separately.
 
 ```mermaid

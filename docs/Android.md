@@ -1,14 +1,14 @@
-# TobiCode Remote · Android 1.0.4-preview (7)
+# TobiCode Remote · Android 1.0.5-preview (8)
 
-**Remote 1.0.4-preview (7).** QR desde Inicio sin iniciar un chat, desvinculación en ambos equipos, historial de preguntas con horas y saltos, formato de texto, capturas y selector de modelo encima del mensaje en Android.
+**Remote 1.0.5-preview (8).** Historial de chats de la carpeta vinculada, con fecha, cambio de conversación y opción de iniciar un chat nuevo. Actualizá Desktop y Android y volvé a vincularlos.
 
-**Remote 1.0.4-preview (7).** Pair from Home without starting a chat, disconnect on either device, jump to timestamped prompts and select a model above the message box and take screenshots on Android.
+**Remote 1.0.5-preview (8).** Browse recent chats in the paired folder, switch conversations or start a new one. Update Desktop and Android and pair again.
 
 [Apache License 2.0](Apache-2.0.txt) · [Terceros / Third parties](../TERCEROS.md)
 
-La versión 1.0.4-preview usa un vínculo LAN nuevo (tc3) para una sola sesión, con vínculo al mostrar el QR en el PC, TLS 1.3 mutuo e identidad de dispositivo en Android Keystore. El acceso por Internet está inactivo en esta compilación. Actualizar desde 1.0.2 exige volver a vincular. El informe de compilación original incluye 22 artefactos cotejados con SHA-256 y cuatro entradas de metadatos; se agregan OkHttp, Okio y Kotlin stdlib a continuación. Los POM declaran Apache-2.0 directamente o por herencia de los POM de Guava y ZXing. Se conserva el aviso Apache encontrado en los archivos. Este inventario acompaña la descarga independiente; no modifica la APK firmada.
+La versión 1.0.5-preview usa un vínculo LAN nuevo (tc3) para la carpeta vinculada, con vínculo al mostrar el QR en el PC, TLS 1.3 mutuo e identidad de dispositivo en Android Keystore. El acceso por Internet está inactivo en esta compilación. Actualizar desde 1.0.2 exige volver a vincular. El informe de compilación original incluye 22 artefactos cotejados con SHA-256 y cuatro entradas de metadatos; se agregan OkHttp, Okio y Kotlin stdlib a continuación. Los POM declaran Apache-2.0 directamente o por herencia de los POM de Guava y ZXing. Se conserva el aviso Apache encontrado en los archivos. Este inventario acompaña la descarga independiente; no modifica la APK firmada.
 
-Version 1.0.4-preview uses new LAN pairing (tc3) for a single session, by showing the QR on the PC, mutual TLS 1.3 and a device identity in Android Keystore. Internet access is inactive in this build. Updating from 1.0.2 requires pairing again. The original build report lists 22 SHA-256 matched artifacts and four metadata entries; OkHttp, Okio and Kotlin stdlib are added below. Maven descriptors declare Apache-2.0 directly or through the Guava and ZXing parent descriptors. The Apache license is provided alongside this inventory for the standalone download. The signed APK is unchanged.
+Version 1.0.5-preview uses new LAN pairing (tc3) for the paired folder, by showing the QR on the PC, mutual TLS 1.3 and a device identity in Android Keystore. Internet access is inactive in this build. Updating from 1.0.2 requires pairing again. The original build report lists 22 SHA-256 matched artifacts and four metadata entries; OkHttp, Okio and Kotlin stdlib are added below. Maven descriptors declare Apache-2.0 directly or through the Guava and ZXing parent descriptors. The Apache license is provided alongside this inventory for the standalone download. The signed APK is unchanged.
 
 | Maven | Version | Tipo / Type |
 |---|---|---|

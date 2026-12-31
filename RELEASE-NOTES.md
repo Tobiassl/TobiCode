@@ -1,8 +1,8 @@
-# TobiCode 1.0.0-preview · Remote 1.0.4-preview (7)
+# TobiCode 1.0.0-preview · Remote 1.0.5-preview (8)
 
-**Remote 1.0.4-preview (7).** QR desde Inicio sin iniciar un chat, desvinculación en ambos equipos, historial de preguntas con horas y saltos, formato de texto, capturas y selector de modelo encima del mensaje en Android.
+**Remote 1.0.5-preview (8).** Historial de chats de la carpeta vinculada, con fecha, cambio de conversación y opción de iniciar un chat nuevo. Actualizá Desktop y Android y volvé a vincularlos.
 
-**Remote 1.0.4-preview (7).** Pair from Home without starting a chat, disconnect on either device, jump to timestamped prompts and select a model above the message box and take screenshots on Android.
+**Remote 1.0.5-preview (8).** Browse recent chats in the paired folder, switch conversations or start a new one. Update Desktop and Android and pair again.
 
 [Descargas y guía](README.md) · [Downloads and setup](README.en.md) · [Release](https://github.com/Tobiassl/TobiCode/releases/tag/v1.0.0-preview)
 
@@ -10,7 +10,7 @@
 
 ## Español
 
-**Actualización:** Remote 1.0.4-preview (LAN) con vínculo tc3 de una sola sesión, y correcciones de estabilidad en Debian 13 x64. Al actualizar Remote hay que volver a vincular; el acceso por Internet sigue inactivo.
+**Actualización:** Remote 1.0.5-preview (LAN) con vínculo tc3 por carpeta, y correcciones de estabilidad en Debian 13 x64. Al actualizar Remote hay que volver a vincular; el acceso por Internet sigue inactivo.
 
 Primera preview pública basada en OpenCode 2.6.7. Windows incluye Desktop, CLI, lanzador WinPE, dictado, herramientas de soporte y APK. Linux y macOS incluyen CLI. La limpieza de Windows requiere confirmaciones; en Unix se limita a análisis y simulación. Remote usa QR y TLS desde Desktop Windows. Apoyo voluntario mediante F9 o `/donar` en terminal.
 
@@ -18,7 +18,7 @@ ZIP revisados: [descargá TestDisk y PhotoRec por separado](docs/Recuperacion.md
 
 ## English
 
-**Update:** Remote 1.0.4-preview (LAN) with tc3 single-session pairing, plus Debian 13 x64 stability fixes. Updating Remote requires pairing again; Internet access remains inactive.
+**Update:** Remote 1.0.5-preview (LAN) with tc3 folder pairing, plus Debian 13 x64 stability fixes. Updating Remote requires pairing again; Internet access remains inactive.
 
 First public preview based on OpenCode 2.6.7. Windows includes Desktop, CLI, a WinPE launcher, dictation, support tools and the APK. Linux and macOS include CLI. Windows cleanup requires confirmations; Unix supports analysis and simulation only. Remote pairs through Windows Desktop using QR and TLS. Optional support via F9 or `/donar` in the terminal.
 
