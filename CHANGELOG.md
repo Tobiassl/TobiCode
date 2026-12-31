@@ -2,9 +2,9 @@
 
 ## [1.0.0-preview](https://github.com/Tobiassl/TobiCode/releases/tag/v1.0.0-preview)
 
-**Remote 1.0.3-preview (LAN).** Nuevo vínculo tc3: QR de un solo uso (2 minutos), código de seis dígitos aprobado en el PC, TLS 1.3 mutuo con identidad de dispositivo en Android Keystore, una sola sesión compartida por hasta ocho horas, reconexión con eventos numerados y acciones sin duplicar. Al actualizar hay que volver a vincular. El acceso por Internet queda inactivo hasta disponer de un relay público. La firma de la APK no cambia.
+**Remote 1.0.3-preview (LAN).** Nuevo vínculo tc3: QR de un solo uso (2 minutos) que se aprueba al mostrarlo en el PC, TLS 1.3 mutuo con identidad de dispositivo en Android Keystore, una sola sesión compartida por hasta ocho horas, reconexión con eventos numerados y acciones sin duplicar. Al actualizar hay que volver a vincular. El acceso por Internet queda inactivo hasta disponer de un relay público. La firma de la APK no cambia.
 
-**Remote 1.0.3-preview (LAN).** New tc3 pairing: single-use QR (2 minutes), six-digit code approved on the PC, mutual TLS 1.3 with a device identity in Android Keystore, one shared session for up to eight hours, reconnection with numbered events and no duplicate actions. Updating requires pairing again. Internet access stays inactive until a public relay is available. The APK signing identity is unchanged.
+**Remote 1.0.3-preview (LAN).** New tc3 pairing: single-use QR (2 minutes) approved by showing it on the PC, mutual TLS 1.3 with a device identity in Android Keystore, one shared session for up to eight hours, reconnection with numbered events and no duplicate actions. Updating requires pairing again. Internet access stays inactive until a public relay is available. The APK signing identity is unchanged.
 
 **[Estabilidad en Debian 13 x64](docs/ESTABILIDAD.md).** El motor Unix conserva informes parciales con Netlink restringido, distingue evidencias BSOD fallidas y permite introducir la contraseña maestra al importar desde una terminal. Los lanzadores indican cómo obtener y verificar el paquete de recuperación. Remote se actualiza a 1.0.3-preview (ver arriba).
 

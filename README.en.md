@@ -80,7 +80,7 @@ TobiCode adapts [OpenCode 2.6.7](https://github.com/anomalyco/opencode/tree/v2.6
 On Android you can read one local session and, if authorized, send text. Pairing shares a single chat, lasts at most eight hours and is revoked from the PC. Tool permissions remain on the PC. Remote provides no full desktop control or model switching from the phone.
 
 1. Install the [Remote APK][apk] on Android 10 or later. Coming from 1.0.2, update it (same signature) and pair again. Open a local session in **Windows Desktop** and use a trusted LAN. Internet access is inactive in this build: do not open router ports.
-2. In Settings → **TobiCode Remote** → **Pair phone**, choose **Connect phone by LAN**. Scan the QR in Remote and compare the six digits on both devices before approving on the PC. The QR is single-use and expires in two minutes: keep it private.
+2. In Settings → **TobiCode Remote** → **Pair phone**, scan the QR in Remote and you are done. The QR is single-use and expires in two minutes: keep it private.
 3. Closing Desktop ends the authorization. Use **Disconnect and revoke** on the PC to withdraw access, especially if you lose the phone. A local task may keep running and is cancelled separately.
 
 ```mermaid

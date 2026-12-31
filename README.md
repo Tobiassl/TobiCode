@@ -80,7 +80,7 @@ TobiCode adapta [OpenCode 2.6.7](https://github.com/anomalyco/opencode/tree/v2.6
 Desde Android podés leer una sesión local y, si la autorizás, enviar texto. El vínculo comparte un solo chat, dura como máximo ocho horas y se revoca desde el PC. Las autorizaciones de herramientas siguen en el PC. Remote no ofrece control completo del escritorio ni cambio de modelo desde el móvil.
 
 1. Instalá la [APK de Remote][apk] en Android 10 o posterior. Si venías de 1.0.2, actualizala (misma firma) y volvé a vincular. Abrí una sesión local en **Desktop para Windows** y usá una red local de confianza. El acceso por Internet está inactivo en esta compilación: no abras puertos del router.
-2. En Ajustes → **TobiCode Remote** → **Vincular móvil**, elegí **Conectar móvil por LAN**. Escaneá el QR desde Remote y compará los seis dígitos en ambos equipos antes de aprobar en el PC. El QR es de un solo uso y caduca en dos minutos: no lo compartas.
+2. En Ajustes → **TobiCode Remote** → **Vincular móvil**, escaneá el QR desde Remote y listo. El QR es de un solo uso y caduca en dos minutos: no lo compartas.
 3. Al cerrar Desktop termina la autorización. Para retirarla, elegí **Desconectar y revocar** en el PC, especialmente si perdés el teléfono. Una tarea local puede seguir en curso y se cancela por separado.
 
 ```mermaid
