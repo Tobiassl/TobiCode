@@ -1,6 +1,6 @@
 # Componentes de terceros · Third-party components
 
-Revisión de la preview 1.0.0. Los avisos identifican dependencias posibles; confirmar la composición exacta de cada ejecutable requiere comparar compilaciones, bibliotecas y dependencias transitivas. Esta revisión no certifica el cumplimiento jurídico.
+Inventario de base 1.0.0, conservado en 1.1.1-preview. / Original dependency inventory retained in 1.1.1-preview. Los avisos identifican dependencias posibles; confirmar la composición exacta de cada ejecutable requiere comparar compilaciones, bibliotecas y dependencias transitivas. Esta revisión no certifica el cumplimiento jurídico.
 
 | Componente | Evidencia y obligaciones |
 |---|---|
@@ -11,7 +11,7 @@ Revisión de la preview 1.0.0. Los avisos identifican dependencias posibles; con
 | MPL y LGPL | Los avisos mencionan resvg, lightningcss y satori (MPL-2.0), sharp (incluye LGPL-3.0+) y OpenTUI (LGPL-2.1+ para componentes). Si se distribuyen, identificar archivos cubiertos, facilitar fuentes y, cuando corresponda, permitir sustitución o reenlazado. |
 | FFmpeg 9.0.2 | OpenTUI 0.9.18 integra FFmpeg mediante enlace estático. LGPL-2.1 o posterior. Fuentes, instrucciones de sustitución y pruebas al final de esta página. |
 | TestDisk / PhotoRec 7.2 | GPL-2.0 o posterior. Los ZIP revisados incluyen lanzadores. Los binarios y bibliotecas de CGSecurity se obtienen mediante [descarga oficial separada](docs/Recuperacion.md). |
-| Remote 1.1.0-preview | [Dependencias Android y licencias](docs/Android.md). Inventario de 22 artefactos originales más OkHttp, Okio y Kotlin stdlib, con SHA-256 de los JAR. En el PC: Go (BSD) y github.com/coder/websocket (MIT); ver `Licenses/Remote-Go.txt` y `Licenses/Remote-WebSocket.txt` en el ZIP. Preservar el texto Apache-2.0, las atribuciones y avisos aplicables. |
+| Remote 1.1.1-preview | [Dependencias Android y licencias](docs/Android.md). Inventario de 22 artefactos originales más OkHttp, Okio y Kotlin stdlib, con SHA-256 de los JAR. En el PC: Go (BSD) y github.com/coder/websocket (MIT); ver `Licenses/Remote-Go.txt` y `Licenses/Remote-WebSocket.txt` en el ZIP. Preservar el texto Apache-2.0, las atribuciones y avisos aplicables. |
 | MCP y Browse | `Private/browse.exe` coincide byte por byte con [@opencode/browse-windows-x64-baseline 0.5.4](https://www.npmjs.com/package/@opencode/browse-windows-x64-baseline/v/0.5.4). La [licencia MIT](docs/Browse-MIT.txt) permite redistribuir conservando el aviso, idéntico a `Licenses/OpenCode.txt`. La comprobación cubre la copia de fábrica; Browse se actualiza con TobiCode. |
 | Otros componentes | Conservar licencias de Inter, Commit Mono, zlib, LLVM, Zig, WebP y demás bibliotecas según `Licenses/`. Comprobar avisos, atribuciones y restricciones sobre nombres de fuentes antes de modificar o redistribuir. |
 
@@ -42,10 +42,12 @@ Links identify upstream versions. A dependency listing alone does not establish 
 
 ## OpenTUI y FFmpeg · Library replacement
 
-[OpenTUI 0.9.18: código y compilación / source and build](https://github.com/anomalyco/opentui/tree/514532afbe14fa133a3ad3ec381d7d5053b72e52/packages/native) · [FFmpeg 9.0.2](https://github.com/Tobiassl/TobiCode/releases/download/v1.1.0-preview/ffmpeg-9.0.2.tar.xz)
+[OpenTUI 0.9.18: código y compilación / source and build](https://github.com/anomalyco/opentui/tree/514532afbe14fa133a3ad3ec381d7d5053b72e52/packages/native) · [FFmpeg 9.0.2](https://github.com/Tobiassl/TobiCode/releases/download/v1.1.1-preview/ffmpeg-9.0.2.tar.xz)
 
 Los cuatro motores contienen las bibliotecas nativas oficiales de esa versión. Para usar una compilación compatible, recompilá OpenTUI con la versión modificada de FFmpeg usando el script de compilación enlazado y las instrucciones de `Licenses/FFMPEG-SOURCE.md`. Definí `OPENTUI_LIB_PATH` solo para el proceso de la CLI con la ruta absoluta de la biblioteca de confianza para tu arquitectura. No cambies la configuración global. Se comprobó la carga externa de la biblioteca oficial en Windows x64 y Linux x64 (WSL). Quedan pendientes macOS y una recompilación modificada.
 
 All four engines contain the matching upstream native libraries. To replace them, rebuild OpenTUI with your modified FFmpeg using the linked build scripts and `Licenses/FFMPEG-SOURCE.md`. Set `OPENTUI_LIB_PATH` for the CLI process only to the absolute path of a trusted compatible library (`opentui.dll`, `libopentui.so`, `libopentui.dylib`). External loading of the original library was verified on Windows x64 and Linux x64 (WSL); macOS and a modified rebuild remain untested.
 
 Se respetan los derechos de modificación, sustitución y depuración de los componentes cubiertos por la LGPL. / The rights to modify, replace and debug LGPL-covered components are preserved, including reverse engineering for debugging such modifications.
+
+Windows / Linux: bun-pty 0.4.11 (MIT), Copyright 2025 Dilip Thapa. Licenses/bun-pty-LICENSE.txt.

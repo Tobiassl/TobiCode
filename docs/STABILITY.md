@@ -1,4 +1,6 @@
-# TobiCode 1.1.0-preview · Debian 13 x64 stability
+> Historical Debian checks. Current preview tested on WSL with a simulated provider.
+
+# TobiCode 1.1.1-preview · Debian 13 x64 stability
 
 - **Network:** `./TobiCode-CLI red [--json] [--internet]` reports unavailable sources independently. If Netlink is restricted, counters from `/proc/net/dev` and routes from `/proc/net/route` can still be available even when local IP addresses are missing. `/etc/resolv.conf` is consulted if no DNS servers are returned. `parcial` and `noDisponibles` describe coverage. Proxy credentials are omitted. Reports may contain local addresses; review them before sharing.
 - **Connectivity:** external tests require `--internet`. It checks DNS, direct TCP/443 and validated TLS for example.com and www.microsoft.com. Detecting proxy variables does not test the proxy. A failed direct connection does not establish that a browser using a proxy is offline.

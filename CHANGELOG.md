@@ -1,5 +1,16 @@
 # Historial · Changelog
 
+## 1.1.1-preview · RC5 · Remote 1.1.1-preview (10)
+
+- Windows: diagnóstico y reparaciones nativas sin WSL, revisión local por operación y comprobación del objetivo. Se conservan el entorno aislado para programar, las exclusiones de limpieza, la bóveda y Remote.
+- Windows: native diagnostics and repairs without WSL, per-operation review and target verification. Programming sandbox, cleanup exclusions, credential vault and Remote separation retained.
+- También se recuperaron scripts y MCP stdio en Linux o WSL 2 y edición revisada fuera de Workspace. / Includes sandboxed scripts and stdio MCP on Linux or WSL 2 and reviewed edits outside Workspace.
+
+**Alcance de pruebas / Test coverage.** Windows x64, Linux bajo WSL y emulador Android. Proveedor simulado con operaciones locales reales en archivos de prueba. No se iniciaron servicios ni se vació DNS en el equipo de trabajo. Sin validar físicamente: arranque desde USB, Windows Server, WinPE (Strelec/Hiren’s), Linux nativo, macOS Intel y ARM64, POCO, extensión Chrome vinculada y sesiones completas con un proveedor externo. Windows sin firma de distribución, macOS sin notarizar.
+
+Windows x64, Linux under WSL and Android emulator. A simulated provider requested real local operations on disposable files. Live service start and DNS flush were not exercised. Physical USB boot, Windows Server, WinPE (Strelec/Hiren’s), native Linux, both Macs, POCO, paired Chrome and full external-provider sessions remain unverified. Windows is unsigned and macOS is not notarized.
+
+
 ## 1.1.0-preview · Candidata / Candidate
 
 Selector local de temporales en Windows, shaders protegidos, Remote 1.1.0-preview (9) y restricciones de herramientas en evaluación. [Permisos / Permissions](docs/PERMISOS.md).
