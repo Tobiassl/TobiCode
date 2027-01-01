@@ -1,3 +1,5 @@
+> Candidata interna. El agente solo dispone de tc_estado. Limpieza en Windows: TobiCode-CLI.exe limpieza. Ningún modelo gratuito nuevo está activo. [Permisos / Permissions](docs/PERMISOS.md)
+
 <p align="center"><img src="docs/logo.png" width="116" alt="TobiCode Portable"></p>
 
 # TobiCode Portable & Remote
@@ -12,7 +14,7 @@ Asistente de inteligencia artificial portable para diagnóstico, reparación, re
 [![Stars](https://img.shields.io/github/stars/Tobiassl/TobiCode?style=flat&color=087f8c)](https://github.com/Tobiassl/TobiCode)
 [![Last commit](https://img.shields.io/github/last-commit/Tobiassl/TobiCode)](https://github.com/Tobiassl/TobiCode/commits/main/)
 
-## Descargas · 1.0.0-preview
+## Descargas · 1.1.0-preview
 
 [![Windows x64](https://img.shields.io/badge/Windows-x64-0969da?style=for-the-badge)][win]
 [![Linux x64](https://img.shields.io/badge/Linux-x64-08696e?style=for-the-badge)][linux]
@@ -26,11 +28,11 @@ Asistente de inteligencia artificial portable para diagnóstico, reparación, re
 
 | ZIP / APK | MiB | Incluye |
 |---|---:|---|
-| [TobiCode-Windows-x64.zip][win] | 302.0 | Desktop, CLI, WinPE, Remote APK |
+| [TobiCode-Windows-x64.zip][win] | 303.0 | Desktop, CLI, WinPE, Remote APK |
 | [TobiCode-Linux-x64.zip][linux] | 146.4 | CLI · x86_64 |
 | [TobiCode-macOS-Intel.zip][intel] | 128.0 | CLI · Intel |
 | [TobiCode-macOS-ARM64.zip][arm] | 129.9 | CLI · Apple Silicon |
-| [TobiCode-Remote.apk][apk] | 2.4 | Android · 1.0.5-preview |
+| [TobiCode-Remote.apk][apk] | 2.4 | Android · 1.1.0-preview |
 
 [![Apoyar](https://img.shields.io/badge/Apoyar-Revolut-08696e)][support]
 
@@ -47,7 +49,7 @@ TobiCode adapta [OpenCode 2.6.7](https://github.com/anomalyco/opencode/tree/v2.6
 - **Rendimiento y red:** revisá CPU, memoria, discos, eventos y conectividad. Los datos SMART y las temperaturas dependen del hardware y de los permisos.
 - **Pantallazos azules:** consultá códigos de parada y buscá volcados de Windows. Un indicio por sí solo no identifica al controlador responsable.
 - **Recuperación:** [descargá TestDisk y PhotoRec por separado](docs/Recuperacion.md). Usalos sobre una copia de la imagen del disco. Guardá lo recuperado en otra unidad.
-- **Limpieza:** en Windows podés simular, excluir categorías y confirmar en el chat y en el equipo antes de eliminar temporales o caché DirectX. Papelera y actualizaciones: solo consulta. Linux y macOS: análisis y simulación.
+- **Limpieza:** revisá temporales en la terminal de Windows. Los shaders quedan protegidos. Unix solo simula.
 - **Dictado en español:** Desktop incluye Vosk local. Con el cursor en el mensaje, usá el micrófono o F10. Falta validar la precisión con voz real.
 
 ## ¿Qué edición me conviene?
@@ -98,7 +100,7 @@ Probá estas consultas en Windows. Pedí primero un diagnóstico sin cambios y r
 - Consultá el estado SMART del SSD e indicá qué datos faltan.
 - Revisá los eventos críticos disponibles de los últimos siete días.
 - Buscá volcados recientes y explicá el código de parada 0x124.
-- Simulá la limpieza de temporales sin borrar archivos.
+- Consultá la protección con tc_estado.
 - Revisá la configuración de red y la resolución DNS.
 - ¿Qué herramientas de rescate hay en este USB?
 
@@ -201,11 +203,11 @@ Consultá el [historial](CHANGELOG.md) y las [versiones publicadas][all]. El bot
 Basado en OpenCode y Rune. La licencia MIT de terceros no se extiende automáticamente a TobiCode. Hay comprobaciones de redistribución pendientes. [Avisos](AVISOS.md) · [Terceros](TERCEROS.md).
 
 [all]: https://github.com/Tobiassl/TobiCode/releases
-[tag]: https://github.com/Tobiassl/TobiCode/releases/tag/v1.0.0-preview
+[tag]: https://github.com/Tobiassl/TobiCode/releases/tag/v1.1.0-preview
 [support]: https://revolut.me/tobiasslpc
-[win]: https://github.com/Tobiassl/TobiCode/releases/download/v1.0.0-preview/TobiCode-Windows-x64.zip
-[linux]: https://github.com/Tobiassl/TobiCode/releases/download/v1.0.0-preview/TobiCode-Linux-x64.zip
-[intel]: https://github.com/Tobiassl/TobiCode/releases/download/v1.0.0-preview/TobiCode-macOS-Intel.zip
-[arm]: https://github.com/Tobiassl/TobiCode/releases/download/v1.0.0-preview/TobiCode-macOS-ARM64.zip
-[apk]: https://github.com/Tobiassl/TobiCode/releases/download/v1.0.0-preview/TobiCode-Remote.apk
-[sha]: https://github.com/Tobiassl/TobiCode/releases/download/v1.0.0-preview/SHA256SUMS.txt
+[win]: https://github.com/Tobiassl/TobiCode/releases/download/v1.1.0-preview/TobiCode-Windows-x64.zip
+[linux]: https://github.com/Tobiassl/TobiCode/releases/download/v1.1.0-preview/TobiCode-Linux-x64.zip
+[intel]: https://github.com/Tobiassl/TobiCode/releases/download/v1.1.0-preview/TobiCode-macOS-Intel.zip
+[arm]: https://github.com/Tobiassl/TobiCode/releases/download/v1.1.0-preview/TobiCode-macOS-ARM64.zip
+[apk]: https://github.com/Tobiassl/TobiCode/releases/download/v1.1.0-preview/TobiCode-Remote.apk
+[sha]: https://github.com/Tobiassl/TobiCode/releases/download/v1.1.0-preview/SHA256SUMS.txt

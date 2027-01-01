@@ -1,5 +1,9 @@
 # Historial · Changelog
 
+## 1.1.0-preview · Candidata / Candidate
+
+Selector local de temporales en Windows, shaders protegidos, Remote 1.1.0-preview (9) y restricciones de herramientas en evaluación. [Permisos / Permissions](docs/PERMISOS.md).
+
 ## [1.0.0-preview](https://github.com/Tobiassl/TobiCode/releases/tag/v1.0.0-preview)
 
 **Remote 1.0.5-preview (8).** Historial de chats de la carpeta vinculada, con fecha, cambio de conversación y opción de iniciar un chat nuevo. Actualizá Desktop y Android y volvé a vincularlos.
