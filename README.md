@@ -1,4 +1,4 @@
-> 1.0.2 · Menos confirmaciones y shaders protegidos. [Permisos](docs/PERMISOS.md) · [Novedades](RELEASE-NOTES.md)
+> 1.0.2 · Permisos en el chat y vaciado opcional de la Papelera. [Permisos](docs/PERMISOS.md) · [Novedades](RELEASE-NOTES.md)
 
 <p align="center"><img src="docs/logo.png" width="116" alt="TobiCode Portable"></p>
 
@@ -49,7 +49,7 @@ TobiCode adapta [OpenCode 2.6.7](https://github.com/anomalyco/opencode/tree/v2.6
 - **Rendimiento y red:** revisá CPU, memoria, discos, eventos y conectividad. Los datos SMART y las temperaturas dependen del hardware y de los permisos.
 - **Pantallazos azules:** consultá códigos de parada y buscá volcados de Windows. Un indicio por sí solo no identifica al controlador responsable.
 - **Recuperación:** [descargá TestDisk y PhotoRec por separado](docs/Recuperacion.md). Usalos sobre una copia de la imagen del disco. Guardá lo recuperado en otra unidad.
-- **Limpieza:** revisá temporales en la terminal de Windows. Los shaders quedan protegidos. Unix solo simula.
+- **Limpieza:** Windows: temporales o Papelera por separado, con autorización en el chat. Los shaders quedan protegidos. Unix solo simula.
 - **Dictado en español:** Desktop incluye Vosk local. Con el cursor en el mensaje, usá el micrófono o F10. Falta validar la precisión con voz real.
 
 ## ¿Qué edición me conviene?

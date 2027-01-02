@@ -1,4 +1,4 @@
-> 1.0.2 · Fewer prompts, protected GPU shaders. [Permissions](docs/PERMISOS.md) · [Release notes](RELEASE-NOTES.md)
+> 1.0.2 · In-chat approvals and optional Recycle Bin cleanup. [Permissions](docs/PERMISOS.md) · [Release notes](RELEASE-NOTES.md)
 
 <p align="center"><img src="docs/logo.png" width="116" alt="TobiCode Portable"></p>
 
@@ -49,7 +49,7 @@ TobiCode adapts [OpenCode 2.6.7](https://github.com/anomalyco/opencode/tree/v2.6
 - **Performance and networking:** inspect CPU usage, memory, disks, events and connectivity. SMART data and temperatures depend on hardware and permissions.
 - **Blue screens:** look up stop codes and locate Windows crash dumps. A single clue cannot identify a faulty driver with certainty.
 - **Recovery:** [download TestDisk and PhotoRec separately](docs/Recuperacion.md). Use them on a copy of a disk image. Save recovered files to a different drive.
-- **Cleanup:** Windows: review temporary files in the local terminal. Shader caches are protected. Unix only simulates.
+- **Cleanup:** Windows: review temporary files or empty the Recycle Bin separately in chat. Shader caches are protected. Unix only simulates.
 - **Spanish dictation:** Desktop includes local Vosk recognition. Focus the message box and use the microphone or F10. Accuracy with live speech still needs testing.
 
 ## Which edition should I use?

@@ -1,14 +1,12 @@
 # Historial · Changelog
 
-## 1.0.2 · Remote 1.0.7 (12)
+## 1.0.2 · Revisión de permisos y Papelera / Permissions and Recycle Bin update
 
-- El chat, las búsquedas y Code Mode de lectura ya no abren una confirmación general. Las operaciones sensibles se revisan cuando se van a ejecutar. En Windows elegí **Confirmar** o **Cancelar**.
-- La limpieza de Windows solo puede eliminar temporales elegibles. Los shaders de GPU y DirectX quedan protegidos incluso si se solicitan expresamente. Linux y macOS mantienen la simulación.
-- Remote conserva la APK firmada 1.0.7 (12). Para aplicar el cambio, actualizá el PC.
-
-- Chat, searches and read-only Code Mode no longer prompt for blanket approval. Sensitive actions are reviewed at execution time. Windows offers **Confirmar** (confirm) and **Cancelar** (cancel).
-- Windows cleanup only deletes eligible temporary files. GPU and DirectX shader caches remain protected even when explicitly requested. Linux and macOS retain simulation only.
-- The signed Remote APK remains 1.0.7 (12). Update the PC to apply this change.
+- Windows: se retiró la ventana externa de confirmación. Las operaciones sensibles usan la solicitud integrada del chat. Si la CLI no puede pedir permiso, cancela la acción. El chat y las lecturas habituales siguen sin interrupciones.
+- La limpieza permite vaciar la Papelera del usuario en la unidad de Windows activa mediante una vista previa y una autorización específica. No se incluye con temporales. Los shaders siguen protegidos.
+- Windows now uses in-chat approvals for sensitive actions instead of a separate confirmation window. Non-interactive clients decline requests they cannot present. Chat and routine reads remain uninterrupted.
+- Windows cleanup can empty the current user's Recycle Bin on the active Windows volume after a preview and separate approval. This is never bundled with temporary files. Shader caches remain protected.
+- Remote 1.0.7 (12) conserva su firma y no requiere reinstalación. / Remote 1.0.7 (12) keeps its signature and needs no reinstall.
 
 
 ## 1.0.1 · Remote 1.0.7 (12)
