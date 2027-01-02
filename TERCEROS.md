@@ -1,6 +1,6 @@
 # Componentes de terceros · Third-party components
 
-Inventario de base 1.0.0, conservado en 1.0.1. / Original dependency inventory retained in 1.0.1. Los avisos identifican dependencias posibles; confirmar la composición exacta de cada ejecutable requiere comparar compilaciones, bibliotecas y dependencias transitivas. Esta revisión no certifica el cumplimiento jurídico.
+Inventario de base 1.0.0, conservado en 1.0.2. / Original dependency inventory retained in 1.0.2. Los avisos identifican dependencias posibles; confirmar la composición exacta de cada ejecutable requiere comparar compilaciones, bibliotecas y dependencias transitivas. Esta revisión no certifica el cumplimiento jurídico.
 
 | Componente | Evidencia y obligaciones |
 |---|---|
@@ -42,7 +42,7 @@ Links identify upstream versions. A dependency listing alone does not establish 
 
 ## OpenTUI y FFmpeg · Library replacement
 
-[OpenTUI 0.9.18: código y compilación / source and build](https://github.com/anomalyco/opentui/tree/514532afbe14fa133a3ad3ec381d7d5053b72e52/packages/native) · [FFmpeg 9.0.2](https://github.com/Tobiassl/TobiCode/releases/download/v1.0.1/ffmpeg-9.0.2.tar.xz)
+[OpenTUI 0.9.18: código y compilación / source and build](https://github.com/anomalyco/opentui/tree/514532afbe14fa133a3ad3ec381d7d5053b72e52/packages/native) · [FFmpeg 9.0.2](https://github.com/Tobiassl/TobiCode/releases/download/v1.0.2/ffmpeg-9.0.2.tar.xz)
 
 Los cuatro motores contienen las bibliotecas nativas oficiales de esa versión. Para usar una compilación compatible, recompilá OpenTUI con la versión modificada de FFmpeg usando el script de compilación enlazado y las instrucciones de `Licenses/FFMPEG-SOURCE.md`. Definí `OPENTUI_LIB_PATH` solo para el proceso de la CLI con la ruta absoluta de la biblioteca de confianza para tu arquitectura. No cambies la configuración global. Se comprobó la carga externa de la biblioteca oficial en Windows x64 y Linux x64 (WSL). Quedan pendientes macOS y una recompilación modificada.
 

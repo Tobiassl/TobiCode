@@ -1,4 +1,4 @@
-> 1.0.1: base 1.0.0 completa con confirmaciones del motor antes de acciones sensibles, sin WSL obligatorio. [Pruebas y limitaciones](RELEASE-NOTES.md). [Permisos / Permissions](docs/PERMISOS.md)
+> 1.0.2 · Menos confirmaciones y shaders protegidos. [Permisos](docs/PERMISOS.md) · [Novedades](RELEASE-NOTES.md)
 
 <p align="center"><img src="docs/logo.png" width="116" alt="TobiCode Portable"></p>
 
@@ -9,12 +9,12 @@
 Asistente de inteligencia artificial portable para diagnóstico, reparación, recuperación y asistencia técnica de equipos informáticos.
 
 [![Release](https://img.shields.io/github/v/release/Tobiassl/TobiCode?include_prereleases&color=087f8c)][all]
-[![1.0.1](https://img.shields.io/badge/status-1.0.1-087f8c)][tag]
+[![1.0.2](https://img.shields.io/badge/status-1.0.2-087f8c)][tag]
 [![Downloads](https://img.shields.io/github/downloads/Tobiassl/TobiCode/total)][all]
 [![Stars](https://img.shields.io/github/stars/Tobiassl/TobiCode?style=flat&color=087f8c)](https://github.com/Tobiassl/TobiCode)
 [![Last commit](https://img.shields.io/github/last-commit/Tobiassl/TobiCode)](https://github.com/Tobiassl/TobiCode/commits/main/)
 
-## Descargas · 1.0.1
+## Descargas · 1.0.2
 
 [![Windows x64](https://img.shields.io/badge/Windows-x64-0969da?style=for-the-badge)][win]
 [![Linux x64](https://img.shields.io/badge/Linux-x64-08696e?style=for-the-badge)][linux]
@@ -203,11 +203,11 @@ Consultá el [historial](CHANGELOG.md) y las [versiones publicadas][all]. El bot
 Basado en OpenCode y Rune. La licencia MIT de terceros no se extiende automáticamente a TobiCode. Hay comprobaciones de redistribución pendientes. [Avisos](AVISOS.md) · [Terceros](TERCEROS.md).
 
 [all]: https://github.com/Tobiassl/TobiCode/releases
-[tag]: https://github.com/Tobiassl/TobiCode/releases/tag/v1.0.1
+[tag]: https://github.com/Tobiassl/TobiCode/releases/tag/v1.0.2
 [support]: https://revolut.me/tobiasslpc
-[win]: https://github.com/Tobiassl/TobiCode/releases/download/v1.0.1/TobiCode-Windows-x64.zip
-[linux]: https://github.com/Tobiassl/TobiCode/releases/download/v1.0.1/TobiCode-Linux-x64.zip
-[intel]: https://github.com/Tobiassl/TobiCode/releases/download/v1.0.1/TobiCode-macOS-Intel.zip
-[arm]: https://github.com/Tobiassl/TobiCode/releases/download/v1.0.1/TobiCode-macOS-ARM64.zip
-[apk]: https://github.com/Tobiassl/TobiCode/releases/download/v1.0.1/TobiCode-Remote.apk
-[sha]: https://github.com/Tobiassl/TobiCode/releases/download/v1.0.1/SHA256SUMS.txt
+[win]: https://github.com/Tobiassl/TobiCode/releases/download/v1.0.2/TobiCode-Windows-x64.zip
+[linux]: https://github.com/Tobiassl/TobiCode/releases/download/v1.0.2/TobiCode-Linux-x64.zip
+[intel]: https://github.com/Tobiassl/TobiCode/releases/download/v1.0.2/TobiCode-macOS-Intel.zip
+[arm]: https://github.com/Tobiassl/TobiCode/releases/download/v1.0.2/TobiCode-macOS-ARM64.zip
+[apk]: https://github.com/Tobiassl/TobiCode/releases/download/v1.0.2/TobiCode-Remote.apk
+[sha]: https://github.com/Tobiassl/TobiCode/releases/download/v1.0.2/SHA256SUMS.txt

@@ -1,5 +1,16 @@
 # Historial · Changelog
 
+## 1.0.2 · Remote 1.0.7 (12)
+
+- El chat, las búsquedas y Code Mode de lectura ya no abren una confirmación general. Las operaciones sensibles se revisan cuando se van a ejecutar. En Windows elegí **Confirmar** o **Cancelar**.
+- La limpieza de Windows solo puede eliminar temporales elegibles. Los shaders de GPU y DirectX quedan protegidos incluso si se solicitan expresamente. Linux y macOS mantienen la simulación.
+- Remote conserva la APK firmada 1.0.7 (12). Para aplicar el cambio, actualizá el PC.
+
+- Chat, searches and read-only Code Mode no longer prompt for blanket approval. Sensitive actions are reviewed at execution time. Windows offers **Confirmar** (confirm) and **Cancelar** (cancel).
+- Windows cleanup only deletes eligible temporary files. GPU and DirectX shader caches remain protected even when explicitly requested. Linux and macOS retain simulation only.
+- The signed Remote APK remains 1.0.7 (12). Update the PC to apply this change.
+
+
 ## 1.0.1 · Remote 1.0.7 (12)
 
 - Base completa 1.0.0 (terminal nativa, programación, MCP, administración, Browse, Remote y WinPE) con una sola capa nueva: confirmaciones interactivas en el motor, específicas y de un solo uso, antes de acciones sensibles. Sin GLM y sin catálogos cerrados de reparaciones.
