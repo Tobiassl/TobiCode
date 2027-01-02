@@ -1,6 +1,8 @@
 > Las pruebas de Debian son históricas. Para esta candidata se probó WSL con un proveedor simulado.
 
-# TobiCode 1.1.1-preview · Estabilidad en Debian 13 x64
+> Las pruebas de Debian son históricas. Para esta candidata se probó WSL con un proveedor simulado.
+
+# TobiCode 1.0.1-preview · Estabilidad en Debian 13 x64
 
 - **Red:** `./TobiCode-CLI red [--json] [--internet]` informa de fuentes no disponibles sin abortar el resto. Si Netlink está restringido, puede mostrar contadores de `/proc/net/dev` y rutas de `/proc/net/route` aunque falten las IP locales. Consulta `/etc/resolv.conf` si no obtiene servidores DNS. `parcial` y `noDisponibles` indican los límites. Los códigos de error no incluyen credenciales del proxy. El informe puede contener IP locales: revisalo antes de compartirlo.
 - **Conectividad:** sin `--internet` no se prueban destinos externos. Con esa opción se consulta DNS y se comprueba la conexión directa TCP/443 y TLS de example.com y www.microsoft.com. Detectar variables de proxy no prueba que el proxy funcione. Un fallo de conexión directa no demuestra que un navegador con proxy esté sin conexión.

@@ -1,5 +1,14 @@
 # Historial · Changelog
 
+## 1.0.1-preview · Remote 1.0.6-preview (11)
+
+- Base completa 1.0.0 (terminal nativa, programación, MCP, administración, Browse, Remote y WinPE) con una sola capa nueva: confirmaciones interactivas en el motor, específicas y de un solo uso, antes de acciones sensibles. Sin GLM y sin catálogos cerrados de reparaciones.
+- Full 1.0.0 base (native terminal, development, MCP, administration, Browse, Remote and WinPE) with one new layer only: engine-side interactive confirmations, specific and one-time, before sensitive actions. No GLM and no closed repair catalogs.
+- Limpieza: la caché DirectX queda fuera de la selección habitual y solo se borra tras solicitud expresa y confirmación específica con la lista exacta. / Cleanup: the DirectX cache is out of the usual selection and is deleted only on express request with a specific confirmation listing the exact files.
+- Remote 1.0.6-preview (11) desde el árbol 1.0.0 (Remote102), firmado con el certificado original. / Remote built from the 1.0.0 tree, signed with the original certificate.
+- Pruebas / Tests: catálogo idéntico a 1.0.0 (12 herramientas, mismo fixture), confirmaciones aprobar/cancelar en archivos desechables, laboratorio de limpieza. Pendientes / Pending: macOS físico, WinPE físico, POCO, USB físico, Chrome vinculado, Windows 10 y sesión completa con proveedor de pago (el gratuito alcanzó el gateway y devolvió su límite de cuota).
+
+
 ## 1.1.1-preview · RC5 · Remote 1.1.1-preview (10)
 
 - Windows: diagnóstico y reparaciones nativas sin WSL, revisión local por operación y comprobación del objetivo. Se conservan el entorno aislado para programar, las exclusiones de limpieza, la bóveda y Remote.
