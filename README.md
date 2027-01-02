@@ -1,4 +1,4 @@
-> 1.0.1-preview: base 1.0.0 completa con confirmaciones del motor antes de acciones sensibles, sin WSL obligatorio. [Pruebas y limitaciones](RELEASE-NOTES.md). [Permisos / Permissions](docs/PERMISOS.md)
+> 1.0.1: base 1.0.0 completa con confirmaciones del motor antes de acciones sensibles, sin WSL obligatorio. [Pruebas y limitaciones](RELEASE-NOTES.md). [Permisos / Permissions](docs/PERMISOS.md)
 
 <p align="center"><img src="docs/logo.png" width="116" alt="TobiCode Portable"></p>
 
@@ -9,12 +9,12 @@
 Asistente de inteligencia artificial portable para diagnóstico, reparación, recuperación y asistencia técnica de equipos informáticos.
 
 [![Release](https://img.shields.io/github/v/release/Tobiassl/TobiCode?include_prereleases&color=087f8c)][all]
-[![Preview](https://img.shields.io/badge/status-Preview-975600)][tag]
+[![1.0.1](https://img.shields.io/badge/status-1.0.1-087f8c)][tag]
 [![Downloads](https://img.shields.io/github/downloads/Tobiassl/TobiCode/total)][all]
 [![Stars](https://img.shields.io/github/stars/Tobiassl/TobiCode?style=flat&color=087f8c)](https://github.com/Tobiassl/TobiCode)
 [![Last commit](https://img.shields.io/github/last-commit/Tobiassl/TobiCode)](https://github.com/Tobiassl/TobiCode/commits/main/)
 
-## Descargas · 1.0.1-preview
+## Descargas · 1.0.1
 
 [![Windows x64](https://img.shields.io/badge/Windows-x64-0969da?style=for-the-badge)][win]
 [![Linux x64](https://img.shields.io/badge/Linux-x64-08696e?style=for-the-badge)][linux]
@@ -30,9 +30,9 @@ Asistente de inteligencia artificial portable para diagnóstico, reparación, re
 |---|---:|---|
 | [TobiCode-Windows-x64.zip][win] | 299.8 | Desktop, CLI, WinPE, Remote APK |
 | [TobiCode-Linux-x64.zip][linux] | 146.4 | CLI · x86_64 |
-| [TobiCode-macOS-Intel.zip][intel] | 128.0 | CLI · Intel |
+| [TobiCode-macOS-Intel.zip][intel] | 128.1 | CLI · Intel |
 | [TobiCode-macOS-ARM64.zip][arm] | 129.9 | CLI · Apple Silicon |
-| [TobiCode-Remote.apk][apk] | 2.0 | Android · 1.0.1-preview |
+| [TobiCode-Remote.apk][apk] | 2.0 | Android · 1.0.7 |
 
 [![Apoyar](https://img.shields.io/badge/Apoyar-Revolut-08696e)][support]
 
@@ -140,7 +140,7 @@ MCP conecta el asistente con herramientas. La disponibilidad depende de la edici
 
 - **Windows x64:** Desktop y terminal comprobados en laboratorio. Windows Server, WinPE físico y Sergei Strelec pendientes. No se incluye una imagen de arranque.
 - **Linux x64:** CLI probada en WSL con proveedor simulado. [Red restringida, BSOD, recuperación y contraseña maestra](docs/ESTABILIDAD.md). **macOS Intel y Apple Silicon:** ejecución física pendiente. La descarga opcional de CGSecurity para Mac es Intel; en Apple Silicon puede requerir Rosetta.
-- **Android 10+:** actualización de 9 a 10 y arranque probados en emulador. Pendientes: POCO, vinculación con cámara y reconexión del móvil.
+- **Android 10+:** Remote 1.0.7 (12). Pendientes: POCO, vinculación con cámara y reconexión del móvil.
 
 ## Privacidad y seguridad
 
@@ -182,7 +182,7 @@ Protegé `Data/` y `Workspace/`. El proveedor de IA puede recibir consultas y re
 
 ## Limitaciones conocidas
 
-Esta preview puede fallar. macOS aún no cuenta con notarización. No desactives SmartScreen, Gatekeeper ni el antivirus. Un cambio de cuenta o equipo puede exigir volver a vincular Remote. En una prueba de CLI, al cambiar la ruta la sesión dejó de aparecer en la lista del proyecto, aunque se pudo exportar por identificador. Conservá la ruta original y una copia cifrada.
+macOS aún no cuenta con notarización. No desactives SmartScreen, Gatekeeper ni el antivirus. Un cambio de cuenta o equipo puede exigir volver a vincular Remote. En una prueba de CLI, al cambiar la ruta la sesión dejó de aparecer en la lista del proyecto, aunque se pudo exportar por identificador. Conservá la ruta original y una copia cifrada.
 
 ## Versiones y actualizaciones
 
@@ -203,11 +203,11 @@ Consultá el [historial](CHANGELOG.md) y las [versiones publicadas][all]. El bot
 Basado en OpenCode y Rune. La licencia MIT de terceros no se extiende automáticamente a TobiCode. Hay comprobaciones de redistribución pendientes. [Avisos](AVISOS.md) · [Terceros](TERCEROS.md).
 
 [all]: https://github.com/Tobiassl/TobiCode/releases
-[tag]: https://github.com/Tobiassl/TobiCode/releases/tag/v1.0.1-preview
+[tag]: https://github.com/Tobiassl/TobiCode/releases/tag/v1.0.1
 [support]: https://revolut.me/tobiasslpc
-[win]: https://github.com/Tobiassl/TobiCode/releases/download/v1.0.1-preview/TobiCode-Windows-x64.zip
-[linux]: https://github.com/Tobiassl/TobiCode/releases/download/v1.0.1-preview/TobiCode-Linux-x64.zip
-[intel]: https://github.com/Tobiassl/TobiCode/releases/download/v1.0.1-preview/TobiCode-macOS-Intel.zip
-[arm]: https://github.com/Tobiassl/TobiCode/releases/download/v1.0.1-preview/TobiCode-macOS-ARM64.zip
-[apk]: https://github.com/Tobiassl/TobiCode/releases/download/v1.0.1-preview/TobiCode-Remote.apk
-[sha]: https://github.com/Tobiassl/TobiCode/releases/download/v1.0.1-preview/SHA256SUMS.txt
+[win]: https://github.com/Tobiassl/TobiCode/releases/download/v1.0.1/TobiCode-Windows-x64.zip
+[linux]: https://github.com/Tobiassl/TobiCode/releases/download/v1.0.1/TobiCode-Linux-x64.zip
+[intel]: https://github.com/Tobiassl/TobiCode/releases/download/v1.0.1/TobiCode-macOS-Intel.zip
+[arm]: https://github.com/Tobiassl/TobiCode/releases/download/v1.0.1/TobiCode-macOS-ARM64.zip
+[apk]: https://github.com/Tobiassl/TobiCode/releases/download/v1.0.1/TobiCode-Remote.apk
+[sha]: https://github.com/Tobiassl/TobiCode/releases/download/v1.0.1/SHA256SUMS.txt

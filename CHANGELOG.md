@@ -1,28 +1,14 @@
 # Historial · Changelog
 
-## 1.0.1-preview · Remote 1.0.6-preview (11)
+## 1.0.1 · Remote 1.0.7 (12)
 
 - Base completa 1.0.0 (terminal nativa, programación, MCP, administración, Browse, Remote y WinPE) con una sola capa nueva: confirmaciones interactivas en el motor, específicas y de un solo uso, antes de acciones sensibles. Sin GLM y sin catálogos cerrados de reparaciones.
 - Full 1.0.0 base (native terminal, development, MCP, administration, Browse, Remote and WinPE) with one new layer only: engine-side interactive confirmations, specific and one-time, before sensitive actions. No GLM and no closed repair catalogs.
 - Limpieza: la caché DirectX queda fuera de la selección habitual y solo se borra tras solicitud expresa y confirmación específica con la lista exacta. / Cleanup: the DirectX cache is out of the usual selection and is deleted only on express request with a specific confirmation listing the exact files.
-- Remote 1.0.6-preview (11) desde el árbol 1.0.0 (Remote102), firmado con el certificado original. / Remote built from the 1.0.0 tree, signed with the original certificate.
-- Pruebas / Tests: catálogo idéntico a 1.0.0 (12 herramientas, mismo fixture), confirmaciones aprobar/cancelar en archivos desechables, laboratorio de limpieza. Pendientes / Pending: macOS físico, WinPE físico, POCO, USB físico, Chrome vinculado, Windows 10 y sesión completa con proveedor de pago (el gratuito alcanzó el gateway y devolvió su límite de cuota).
-
-
-## 1.1.1-preview · RC5 · Remote 1.1.1-preview (10)
-
-- Windows: diagnóstico y reparaciones nativas sin WSL, revisión local por operación y comprobación del objetivo. Se conservan el entorno aislado para programar, las exclusiones de limpieza, la bóveda y Remote.
-- Windows: native diagnostics and repairs without WSL, per-operation review and target verification. Programming sandbox, cleanup exclusions, credential vault and Remote separation retained.
-- También se recuperaron scripts y MCP stdio en Linux o WSL 2 y edición revisada fuera de Workspace. / Includes sandboxed scripts and stdio MCP on Linux or WSL 2 and reviewed edits outside Workspace.
-
-**Alcance de pruebas / Test coverage.** Windows x64, Linux bajo WSL y emulador Android. Proveedor simulado con operaciones locales reales en archivos de prueba. No se iniciaron servicios ni se vació DNS en el equipo de trabajo. Sin validar físicamente: arranque desde USB, Windows Server, WinPE (Strelec/Hiren’s), Linux nativo, macOS Intel y ARM64, POCO, extensión Chrome vinculada y sesiones completas con un proveedor externo. Windows sin firma de distribución, macOS sin notarizar.
-
-Windows x64, Linux under WSL and Android emulator. A simulated provider requested real local operations on disposable files. Live service start and DNS flush were not exercised. Physical USB boot, Windows Server, WinPE (Strelec/Hiren’s), native Linux, both Macs, POCO, paired Chrome and full external-provider sessions remain unverified. Windows is unsigned and macOS is not notarized.
-
-
-## 1.1.0-preview · Candidata / Candidate
-
-Selector local de temporales en Windows, shaders protegidos, Remote 1.1.0-preview (9) y restricciones de herramientas en evaluación. [Permisos / Permissions](docs/PERMISOS.md).
+- Remote 1.0.7 (12) desde el árbol 1.0.0 (Remote102), firmado con el certificado original. / Remote built from the 1.0.0 tree, signed with the original certificate.
+- Restaurado el inicio de MCP, el diagnóstico parcial de red y la validación de códigos y volcados BSOD. La CLI Unix conserva la terminal para confirmar en run.
+- Restored MCP startup, partial network diagnostics and BSOD code and dump validation. Unix CLI run retains its controlling terminal for approvals.
+- Pendientes de prueba física / Physical tests pending: Windows 10, Windows Server, WinPE, macOS, POCO, USB, Chrome.
 
 ## [1.0.0-preview](https://github.com/Tobiassl/TobiCode/releases/tag/v1.0.0-preview)
 
